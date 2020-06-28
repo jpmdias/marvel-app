@@ -1,6 +1,6 @@
 # marvel-app
 
-##iOS Coding Challenge
+## iOS Coding Challenge
 
 This test should result in a project, driven by data from the Marvel API, that meets the acceptance criteria of the following user stories:
 
