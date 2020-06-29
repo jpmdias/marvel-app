@@ -7,6 +7,6 @@
 	<key>PUBLIC_KEY</key>
 	<string></string>
 	<key>BASE_URL</key>
-	<string>https://gateway.marvel.com</string>
+	<string>https://gateway.marvel.com/v1/public/</string>
 </dict>
 </plist>
