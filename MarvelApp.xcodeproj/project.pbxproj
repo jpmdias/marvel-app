@@ -14,7 +14,7 @@
 		D43BF4F024A94A5E00997F5B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D43BF4EF24A94A5E00997F5B /* Preview Assets.xcassets */; };
 		D43BF4F324A94A5E00997F5B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D43BF4F124A94A5E00997F5B /* LaunchScreen.storyboard */; };
 		D43BF4FE24A94A5E00997F5B /* MarvelAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF4FD24A94A5E00997F5B /* MarvelAppTests.swift */; };
-		D43BF51824A95D6200997F5B /* MarvelServiceAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF51724A95D6200997F5B /* MarvelServiceAPI.swift */; };
+		D43BF51824A95D6200997F5B /* ServiceAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF51724A95D6200997F5B /* ServiceAPI.swift */; };
 		D49AAAE124A98459006A53EB /* APIConfiguration.plist in Resources */ = {isa = PBXBuildFile; fileRef = D49AAAE024A98459006A53EB /* APIConfiguration.plist */; };
 /* End PBXBuildFile section */
 
@@ -40,7 +40,7 @@
 		D43BF4F924A94A5E00997F5B /* MarvelAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MarvelAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D43BF4FD24A94A5E00997F5B /* MarvelAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarvelAppTests.swift; sourceTree = "<group>"; };
 		D43BF4FF24A94A5E00997F5B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		D43BF51724A95D6200997F5B /* MarvelServiceAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarvelServiceAPI.swift; sourceTree = "<group>"; };
+		D43BF51724A95D6200997F5B /* ServiceAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceAPI.swift; sourceTree = "<group>"; };
 		D49AAAE024A98459006A53EB /* APIConfiguration.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = APIConfiguration.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -107,7 +107,7 @@
 			isa = PBXGroup;
 			children = (
 				D43BF50E24A9557C00997F5B /* Repositories */,
-				D43BF51724A95D6200997F5B /* MarvelServiceAPI.swift */,
+				D43BF51724A95D6200997F5B /* ServiceAPI.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -304,7 +304,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D43BF4E724A94A5D00997F5B /* AppDelegate.swift in Sources */,
-				D43BF51824A95D6200997F5B /* MarvelServiceAPI.swift in Sources */,
+				D43BF51824A95D6200997F5B /* ServiceAPI.swift in Sources */,
 				D43BF4E924A94A5D00997F5B /* SceneDelegate.swift in Sources */,
 				D43BF4EB24A94A5D00997F5B /* ContentView.swift in Sources */,
 			);
