@@ -6,21 +6,36 @@ struct HeroesListView: View {
 
     var body: some View {
         NavigationView {
-            List {
+            VStack {
                 if viewModel.state == .loading {
                     ActivityIndicatorView()
                 } else if viewModel.state == .failed {
-
+                    ErrorRetryView(error: viewModel.error!) {
+                        self.viewModel.fetchData()
+                    }
                 } else {
-                    SearchBarView(placeholder: "Search a Marvel character", text: $viewModel.query)
-                        .listRowInsets(EdgeInsets(top: 0, leading: 8, bottom: 0, trailing: 8))
+                    List {
+                        SearchBarView(placeholder: "Search a Marvel character", text: $viewModel.query)
+                            .listRowInsets(EdgeInsets(top: 0, leading: 8, bottom: 0, trailing: 8))
+                        if viewModel.state == .loaded {
+                            Section(header: Text("Characters")) {
+                                ForEach(viewModel.characters) { character in
+                                    NavigationLink(destination: HeroDetailsView()) {
+                                        Text(character.name)
+                                    }
+                                }
+                            }
+                        } else if viewModel.state == .search {
+                            Text("Search")
+                        }
+                    }
                 }
 
             }
-            .navigationBarTitle("Marvel Heroes")
             .onAppear {
                 self.viewModel.startObserve()
             }
+            .navigationBarTitle("Marvel Heroes")
         }
     }
 }

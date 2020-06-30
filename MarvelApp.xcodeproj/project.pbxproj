@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		D42A141224AADC04005F8E74 /* ErrorRetryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D42A141124AADC04005F8E74 /* ErrorRetryView.swift */; };
+		D42A141424AAF497005F8E74 /* Sequence+KeyPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = D42A141324AAF497005F8E74 /* Sequence+KeyPath.swift */; };
 		D43BF4E724A94A5D00997F5B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF4E624A94A5D00997F5B /* AppDelegate.swift */; };
 		D43BF4E924A94A5D00997F5B /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF4E824A94A5D00997F5B /* SceneDelegate.swift */; };
 		D43BF4EB24A94A5D00997F5B /* HeroesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF4EA24A94A5D00997F5B /* HeroesListView.swift */; };
@@ -43,6 +44,7 @@
 
 /* Begin PBXFileReference section */
 		D42A141124AADC04005F8E74 /* ErrorRetryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorRetryView.swift; sourceTree = "<group>"; };
+		D42A141324AAF497005F8E74 /* Sequence+KeyPath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sequence+KeyPath.swift"; sourceTree = "<group>"; };
 		D43BF4E324A94A5D00997F5B /* MarvelApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MarvelApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D43BF4E624A94A5D00997F5B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		D43BF4E824A94A5D00997F5B /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -153,6 +155,7 @@
 			isa = PBXGroup;
 			children = (
 				D49AAAED24A99C1E006A53EB /* Decodable+Stub.swift */,
+				D42A141324AAF497005F8E74 /* Sequence+KeyPath.swift */,
 			);
 			path = Helpers;
 			sourceTree = "<group>";
@@ -369,6 +372,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D49AAAE524A9955F006A53EB /* Hero.swift in Sources */,
+				D42A141424AAF497005F8E74 /* Sequence+KeyPath.swift in Sources */,
 				D4843B7B24AA6AB6009CD457 /* CharactersRepository.swift in Sources */,
 				D43BF4E724A94A5D00997F5B /* AppDelegate.swift in Sources */,
 				D43BF51824A95D6200997F5B /* ServiceAPI.swift in Sources */,

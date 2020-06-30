@@ -17,3 +17,5 @@ extension Hero: Hashable {
         lhs.id == rhs.id
     }
 }
+
+extension Hero: Identifiable {}

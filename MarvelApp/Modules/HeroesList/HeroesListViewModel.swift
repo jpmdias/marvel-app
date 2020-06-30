@@ -13,9 +13,9 @@ final class HeroesListViewModel: ObservableObject {
     // State
     @Published var state: ContentState
     @Published var query: String
-    @Published var characters: Set<Hero>
+    @Published var characters: [Hero]
     @Published var error: Error?
-    @Published var results: Set<Hero>?
+    @Published var results: [Hero]?
 
     // Properties
     let repository: CharactersRepository
@@ -36,7 +36,7 @@ final class HeroesListViewModel: ObservableObject {
         repository.characters
             .sink { [weak self] characters in
                 guard let self = self else { return }
-                self.characters = characters
+                self.characters = Array(characters).sorted(by: \.name)
                 if self.state == .search {
                     self.search(query: self.query)
                 } else {
@@ -67,13 +67,9 @@ final class HeroesListViewModel: ObservableObject {
             return
         }
 
-        let matches = characters.filter { $0.name.starts(with: query) }
         state = .search
-        if matches.isEmpty {
-            repository.fetch(startingWith: query) { _ in }
-        } else {
-            results = matches
-        }
+        repository.fetch(startingWith: query) { _ in }
+        results = characters.filter { $0.name.starts(with: query) }
     }
 
     func startObserve() {
