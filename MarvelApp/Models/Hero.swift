@@ -10,3 +10,10 @@ struct Hero {
 }
 
 extension Hero: Decodable {}
+
+extension Hero: Hashable {
+    
+    static func == (lhs: Hero, rhs: Hero) -> Bool {
+        lhs.id == rhs.id
+    }
+}

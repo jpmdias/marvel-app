@@ -2,7 +2,17 @@ import Foundation
 
 struct HeroResource {
     let name: String
-    let resourceURI: String
+    let uri: String
 }
 
-extension HeroResource: Decodable {}
+extension HeroResource: Decodable {
+
+    enum CodingKeys: String, CodingKey {
+        case name
+        case uri
+    }
+}
+
+extension HeroResource: Hashable {
+    
+}

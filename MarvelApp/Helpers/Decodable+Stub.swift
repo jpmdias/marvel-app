@@ -1,11 +1,3 @@
-//
-//  Decodable+Stub.swift
-//  MarvelApp
-//
-//  Created by user176343 on 6/29/20.
-//  Copyright © 2020 jpmdias. All rights reserved.
-//
-
 import Foundation
 
 extension Decodable {
