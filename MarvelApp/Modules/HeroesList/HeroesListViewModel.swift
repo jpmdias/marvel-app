@@ -43,9 +43,14 @@ final class HeroesListViewModel: ObservableObject {
                     self.state = .loaded
                 }
             }
+
+        fetchData()
     }
 
-    func loadMoreResults() {
+    func fetchData() {
+        if self.characters.isEmpty {
+            self.state = .loading
+        }
         repository.fetch { [weak self] in
             guard let self = self else { return }
             if self.characters.isEmpty {

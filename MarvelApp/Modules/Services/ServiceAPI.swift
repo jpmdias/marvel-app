@@ -32,32 +32,40 @@ final class ServiceAPI {
 
     func get<T: Decodable>(path: String, params: Parameters = [:], completion: @escaping (Result<T, Error>) -> Void) {
             guard let url = self.generateURL(path, with: params) else {
-                return completion(.failure(APIError.invalidURL))
+                return executeInMainThread(completion, with: .failure(APIError.invalidURL))
             }
-            self.session.dataTask(with: url) { (data, response, error) in
+            self.session.dataTask(with: url) { [weak self] (data, response, error) in
+                guard let self = self else { return }
+
                 if let error = error {
-                    return completion(.failure(APIError.error(error as NSError)))
+                    return self.executeInMainThread(completion, with: .failure(APIError.error(error as NSError)))
                 }
 
                 guard
                     let httpResponse = response as? HTTPURLResponse,
                     200...300 ~= httpResponse.statusCode
-                    else {
-                        return completion(.failure(APIError.badResponse))
+                else {
+                    return self.executeInMainThread(completion, with: .failure(APIError.badResponse))
                 }
 
                 guard let data = data else {
-                    return completion(.failure(APIError.noData))
+                    return self.executeInMainThread(completion, with: .failure(APIError.noData))
                 }
 
                 do {
                     let model = try self.jsonDecode.decode(T.self, from: data)
-                    completion(.success(model))
+                    self.executeInMainThread(completion, with: .success(model))
                 } catch let error as NSError{
                     print(error.localizedDescription)
-                    completion(.failure(APIError.decodeError))
+                    self.executeInMainThread(completion, with: .failure(APIError.decodeError))
                 }
             }.resume()
+    }
+
+    private func executeInMainThread<T: Decodable>(_ completion: @escaping (Result<T, Error>) -> Void, with result: Result<T, Error>) {
+        DispatchQueue.main.async {
+            completion(result)
+        }
     }
 
     private func generateURL(_ path: String, with query: Parameters) -> URL? {
