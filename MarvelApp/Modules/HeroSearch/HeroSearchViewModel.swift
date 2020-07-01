@@ -4,8 +4,10 @@ import Combine
 final class HeroSearchViewModel: ObservableObject {
 
     // Ideally this would have associated values
-    // Swift UI currently doesn't allow "if let"
+    // Swift UI currently doesn't allow "if let" (soon)
     // conditions on body variable.
+    // And workarounds that use AnyView
+    // reduces performance.
     enum ContentState {
         case empty
         case loading
@@ -13,13 +15,11 @@ final class HeroSearchViewModel: ObservableObject {
         case loaded // loaded(results)
     }
 
-    // State
     @Published var state: ContentState
     @Published var query: String
     @Published var error: Error?
     @Published var results: [Hero]?
 
-    // Properties
     let provider: CharactersProvider
 
     private var subscriptionToken: AnyCancellable?

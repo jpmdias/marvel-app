@@ -7,7 +7,7 @@ final class HeroesListViewModel: ObservableObject {
     // Swift UI currently doesn't allow "if let" (soon)
     // conditions on body variable.
     // And workarounds that use AnyView
-    // reduces performance
+    // reduces performance.
     enum ContentState {
         case loading
         case failed // failed(error)
@@ -15,13 +15,11 @@ final class HeroesListViewModel: ObservableObject {
         case fetchingMore
     }
 
-    // State
     @Published var state: ContentState
     @Published var query: String
     @Published var characters: [Hero]
     @Published var error: Error?
 
-    // Properties
     private let repository: CharactersRepository
 
     private var cancelBag = Set<AnyCancellable>()
