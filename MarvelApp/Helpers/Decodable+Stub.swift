@@ -1,7 +1,7 @@
 import Foundation
 
 extension Decodable {
-
+    
     static var stubbed: Self? {
         Bundle.main.url(forResource: String(describing: self).lowercased(), withExtension: "json")
             .map { try? Data(contentsOf: $0) }

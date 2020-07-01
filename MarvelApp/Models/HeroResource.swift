@@ -13,6 +13,6 @@ extension HeroResource: Decodable {
     }
 }
 
-extension HeroResource: Hashable {
-    
+extension HeroResource: Hashable {}
+
 }
