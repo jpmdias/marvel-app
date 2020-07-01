@@ -47,12 +47,12 @@ struct HeroesListView: View {
                                 }
                             }
                         ) {
-                            ForEach(viewModel.characters) { character in
-                                NavigationLink(destination: HeroDetailsView()) {
-                                    Text(character.name)
+                            ForEach(viewModel.heroes) { hero in
+                                NavigationLink(destination: HeroDetailsView(viewModel: .init(heroID: hero.id, repository: HeroesRepositoryImpl(provider: ServiceAPI.shared)))) {
+                                    Text(hero.name)
                                 }
                                 .onAppear {
-                                    if self.viewModel.characters.last?.id == character.id {
+                                    if self.viewModel.heroes.last?.id == hero.id {
                                         self.viewModel.notifyLastRowAppeared()
                                     }
                                 }
@@ -73,7 +73,7 @@ struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
         HeroesListView(
             viewModel: .init(
-                repository: CharactersRepositoryImpl(
+                repository: HeroesRepositoryImpl(
                     provider: ServiceAPI.shared
                 )
             )

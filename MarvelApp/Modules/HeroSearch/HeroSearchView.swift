@@ -24,7 +24,7 @@ struct HeroSearchView: View {
 
     var body: some View {
         VStack {
-            SearchBarView(placeholder: "Search a Marvel character", text: $viewModel.query)
+            SearchBarView(placeholder: "Search a Marvel hero", text: $viewModel.query)
             if viewModel.state == .loading {
                 loadingView
             } else if viewModel.state == .failed {
@@ -35,9 +35,9 @@ struct HeroSearchView: View {
                         if viewModel.results!.isEmpty {
                             Text("No results found")
                         } else {
-                            ForEach(viewModel.results!) { character in
-                                NavigationLink(destination: HeroDetailsView()) {
-                                    Text(character.name)
+                            ForEach(viewModel.results!) { hero in
+                                NavigationLink(destination: HeroDetailsView(viewModel: .init(heroID: hero.id, repository: HeroesRepositoryImpl(provider: ServiceAPI.shared)))) {
+                                    Text(hero.name)
                                 }
                             }
                         }
@@ -46,6 +46,9 @@ struct HeroSearchView: View {
             }
         }
         .navigationBarTitle("Search")
+        .onAppear {
+            self.viewModel.observe()
+        }
     }
 }
 

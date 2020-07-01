@@ -17,23 +17,23 @@ final class HeroesListViewModel: ObservableObject {
 
     @Published var state: ContentState
     @Published var query: String
-    @Published var characters: [Hero]
+    @Published var heroes: [Hero]
     @Published var error: Error?
 
-    private let repository: CharactersRepository
+    private let repository: HeroesRepository
 
     private var cancelBag = Set<AnyCancellable>()
 
-    init(repository: CharactersRepository) {
+    init(repository: HeroesRepository) {
         self.repository = repository
         self.state = .loading
         self.query = ""
-        self.characters = []
+        self.heroes = []
 
-        repository.characters
-            .sink { [weak self] characters in
+        repository.heroes
+            .sink { [weak self] heroes in
                 guard let self = self else { return }
-                self.characters = Array(characters).sorted(by: \.name)
+                self.heroes = Array(heroes).sorted(by: \.name)
                 self.state = .loaded
             }
             .store(in: &cancelBag)
@@ -42,14 +42,14 @@ final class HeroesListViewModel: ObservableObject {
     }
 
     func fetchData() {
-        if characters.isEmpty {
+        if heroes.isEmpty {
             state = .loading
         } else {
             state = .fetchingMore
         }
         repository.fetch { [weak self] in
             guard let self = self else { return }
-            if self.characters.isEmpty {
+            if self.heroes.isEmpty {
                 self.state = .failed
                 self.error = $0
             }

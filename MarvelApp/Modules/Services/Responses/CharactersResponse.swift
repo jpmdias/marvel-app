@@ -1,9 +1,9 @@
-struct CharactersResponse {
+struct HeroesResponse {
     let count: Int
     let results: [Hero]
 }
 
-extension CharactersResponse: Decodable {
+extension HeroesResponse: Decodable {
 
     enum CodingKeys: String, CodingKey {
         case count

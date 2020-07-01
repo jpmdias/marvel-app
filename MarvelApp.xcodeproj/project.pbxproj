@@ -17,10 +17,10 @@
 		D43BF4F324A94A5E00997F5B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D43BF4F124A94A5E00997F5B /* LaunchScreen.storyboard */; };
 		D43BF4FE24A94A5E00997F5B /* MarvelAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF4FD24A94A5E00997F5B /* MarvelAppTests.swift */; };
 		D43BF51824A95D6200997F5B /* ServiceAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF51724A95D6200997F5B /* ServiceAPI.swift */; };
-		D4843B7924AA6694009CD457 /* CharactersResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4843B7824AA6694009CD457 /* CharactersResponse.swift */; };
-		D4843B7B24AA6AB6009CD457 /* CharactersRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4843B7A24AA6AB6009CD457 /* CharactersRepository.swift */; };
+		D4843B7924AA6694009CD457 /* HeroesResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4843B7824AA6694009CD457 /* HeroesResponse.swift */; };
+		D4843B7B24AA6AB6009CD457 /* HeroesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4843B7A24AA6AB6009CD457 /* HeroesRepository.swift */; };
 		D4843B7D24AA6B89009CD457 /* ImageLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4843B7C24AA6B89009CD457 /* ImageLoader.swift */; };
-		D4843B8124AA7148009CD457 /* CharactersProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4843B8024AA7148009CD457 /* CharactersProvider.swift */; };
+		D4843B8124AA7148009CD457 /* HeroesInformationProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4843B8024AA7148009CD457 /* HeroesInformationProvider.swift */; };
 		D4843B8324AA7F72009CD457 /* SearchBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4843B8224AA7F72009CD457 /* SearchBarView.swift */; };
 		D4843B8524AA80F0009CD457 /* HeroesListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4843B8424AA80F0009CD457 /* HeroesListViewModel.swift */; };
 		D49AAAE124A98459006A53EB /* APIConfiguration.plist in Resources */ = {isa = PBXBuildFile; fileRef = D49AAAE024A98459006A53EB /* APIConfiguration.plist */; };
@@ -30,6 +30,9 @@
 		D49AAAEE24A99C1E006A53EB /* Decodable+Stub.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49AAAED24A99C1E006A53EB /* Decodable+Stub.swift */; };
 		D49AAAF024A9A36F006A53EB /* HeroDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49AAAEF24A9A36F006A53EB /* HeroDetailsView.swift */; };
 		D49AAAF324A9A40A006A53EB /* ActivityIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49AAAF224A9A40A006A53EB /* ActivityIndicatorView.swift */; };
+		D4BFBA1F24AC1B7900D9E5D0 /* HeroSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4BFBA1E24AC1B7900D9E5D0 /* HeroSearchView.swift */; };
+		D4BFBA2124AC1BDE00D9E5D0 /* HeroSearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4BFBA2024AC1BDE00D9E5D0 /* HeroSearchViewModel.swift */; };
+		D4BFBA2324AC3C9900D9E5D0 /* HeroDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4BFBA2224AC3C9900D9E5D0 /* HeroDetailsViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -57,10 +60,10 @@
 		D43BF4FD24A94A5E00997F5B /* MarvelAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarvelAppTests.swift; sourceTree = "<group>"; };
 		D43BF4FF24A94A5E00997F5B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D43BF51724A95D6200997F5B /* ServiceAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceAPI.swift; sourceTree = "<group>"; };
-		D4843B7824AA6694009CD457 /* CharactersResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharactersResponse.swift; sourceTree = "<group>"; };
-		D4843B7A24AA6AB6009CD457 /* CharactersRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharactersRepository.swift; sourceTree = "<group>"; };
+		D4843B7824AA6694009CD457 /* HeroesResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroesResponse.swift; sourceTree = "<group>"; };
+		D4843B7A24AA6AB6009CD457 /* HeroesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroesRepository.swift; sourceTree = "<group>"; };
 		D4843B7C24AA6B89009CD457 /* ImageLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageLoader.swift; sourceTree = "<group>"; };
-		D4843B8024AA7148009CD457 /* CharactersProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharactersProvider.swift; sourceTree = "<group>"; };
+		D4843B8024AA7148009CD457 /* HeroesInformationProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroesInformationProvider.swift; sourceTree = "<group>"; };
 		D4843B8224AA7F72009CD457 /* SearchBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBarView.swift; sourceTree = "<group>"; };
 		D4843B8424AA80F0009CD457 /* HeroesListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroesListViewModel.swift; sourceTree = "<group>"; };
 		D49AAAE024A98459006A53EB /* APIConfiguration.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = APIConfiguration.plist; sourceTree = "<group>"; };
@@ -70,6 +73,9 @@
 		D49AAAED24A99C1E006A53EB /* Decodable+Stub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Decodable+Stub.swift"; sourceTree = "<group>"; };
 		D49AAAEF24A9A36F006A53EB /* HeroDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroDetailsView.swift; sourceTree = "<group>"; };
 		D49AAAF224A9A40A006A53EB /* ActivityIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityIndicatorView.swift; sourceTree = "<group>"; };
+		D4BFBA1E24AC1B7900D9E5D0 /* HeroSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroSearchView.swift; sourceTree = "<group>"; };
+		D4BFBA2024AC1BDE00D9E5D0 /* HeroSearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroSearchViewModel.swift; sourceTree = "<group>"; };
+		D4BFBA2224AC3C9900D9E5D0 /* HeroDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroDetailsViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -175,7 +181,7 @@
 		D43BF50E24A9557C00997F5B /* Repositories */ = {
 			isa = PBXGroup;
 			children = (
-				D4843B7A24AA6AB6009CD457 /* CharactersRepository.swift */,
+				D4843B7A24AA6AB6009CD457 /* HeroesRepository.swift */,
 			);
 			path = Repositories;
 			sourceTree = "<group>";
@@ -201,6 +207,7 @@
 		D43BF51424A95B8B00997F5B /* Modules */ = {
 			isa = PBXGroup;
 			children = (
+				D4BFBA1D24AC1B3000D9E5D0 /* HeroSearch */,
 				D43BF51624A95BB000997F5B /* HeroDetails */,
 				D43BF51524A95B9C00997F5B /* HeroesList */,
 			);
@@ -210,8 +217,8 @@
 		D43BF51524A95B9C00997F5B /* HeroesList */ = {
 			isa = PBXGroup;
 			children = (
-				D4843B8424AA80F0009CD457 /* HeroesListViewModel.swift */,
 				D43BF4EA24A94A5D00997F5B /* HeroesListView.swift */,
+				D4843B8424AA80F0009CD457 /* HeroesListViewModel.swift */,
 			);
 			path = HeroesList;
 			sourceTree = "<group>";
@@ -220,6 +227,7 @@
 			isa = PBXGroup;
 			children = (
 				D49AAAEF24A9A36F006A53EB /* HeroDetailsView.swift */,
+				D4BFBA2224AC3C9900D9E5D0 /* HeroDetailsViewModel.swift */,
 			);
 			path = HeroDetails;
 			sourceTree = "<group>";
@@ -227,7 +235,7 @@
 		D4843B7724AA6681009CD457 /* Responses */ = {
 			isa = PBXGroup;
 			children = (
-				D4843B7824AA6694009CD457 /* CharactersResponse.swift */,
+				D4843B7824AA6694009CD457 /* HeroesResponse.swift */,
 			);
 			path = Responses;
 			sourceTree = "<group>";
@@ -235,7 +243,8 @@
 		D4843B7E24AA704F009CD457 /* Providers */ = {
 			isa = PBXGroup;
 			children = (
-				D4843B8024AA7148009CD457 /* CharactersProvider.swift */,
+				D4BFBA2624AC46C700D9E5D0 /* New Group */,
+				D4843B8024AA7148009CD457 /* HeroesInformationProvider.swift */,
 			);
 			path = Providers;
 			sourceTree = "<group>";
@@ -266,6 +275,22 @@
 				D4843B7C24AA6B89009CD457 /* ImageLoader.swift */,
 			);
 			path = Bindings;
+			sourceTree = "<group>";
+		};
+		D4BFBA1D24AC1B3000D9E5D0 /* HeroSearch */ = {
+			isa = PBXGroup;
+			children = (
+				D4BFBA1E24AC1B7900D9E5D0 /* HeroSearchView.swift */,
+				D4BFBA2024AC1BDE00D9E5D0 /* HeroSearchViewModel.swift */,
+			);
+			path = HeroSearch;
+			sourceTree = "<group>";
+		};
+		D4BFBA2624AC46C700D9E5D0 /* New Group */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "New Group";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -373,18 +398,21 @@
 			files = (
 				D49AAAE524A9955F006A53EB /* Hero.swift in Sources */,
 				D42A141424AAF497005F8E74 /* Sequence+KeyPath.swift in Sources */,
-				D4843B7B24AA6AB6009CD457 /* CharactersRepository.swift in Sources */,
+				D4843B7B24AA6AB6009CD457 /* HeroesRepository.swift in Sources */,
 				D43BF4E724A94A5D00997F5B /* AppDelegate.swift in Sources */,
+				D4BFBA2124AC1BDE00D9E5D0 /* HeroSearchViewModel.swift in Sources */,
 				D43BF51824A95D6200997F5B /* ServiceAPI.swift in Sources */,
 				D49AAAE924A99883006A53EB /* HeroResource.swift in Sources */,
 				D4843B8524AA80F0009CD457 /* HeroesListViewModel.swift in Sources */,
-				D4843B8124AA7148009CD457 /* CharactersProvider.swift in Sources */,
+				D4843B8124AA7148009CD457 /* HeroesInformationProvider.swift in Sources */,
+				D4BFBA2324AC3C9900D9E5D0 /* HeroDetailsViewModel.swift in Sources */,
 				D49AAAEE24A99C1E006A53EB /* Decodable+Stub.swift in Sources */,
 				D43BF4E924A94A5D00997F5B /* SceneDelegate.swift in Sources */,
-				D4843B7924AA6694009CD457 /* CharactersResponse.swift in Sources */,
+				D4843B7924AA6694009CD457 /* HeroesResponse.swift in Sources */,
 				D4843B8324AA7F72009CD457 /* SearchBarView.swift in Sources */,
 				D49AAAF324A9A40A006A53EB /* ActivityIndicatorView.swift in Sources */,
 				D43BF4EB24A94A5D00997F5B /* HeroesListView.swift in Sources */,
+				D4BFBA1F24AC1B7900D9E5D0 /* HeroSearchView.swift in Sources */,
 				D49AAAF024A9A36F006A53EB /* HeroDetailsView.swift in Sources */,
 				D4843B7D24AA6B89009CD457 /* ImageLoader.swift in Sources */,
 				D42A141224AADC04005F8E74 /* ErrorRetryView.swift in Sources */,

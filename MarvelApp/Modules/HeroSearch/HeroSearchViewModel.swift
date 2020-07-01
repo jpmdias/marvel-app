@@ -20,7 +20,7 @@ final class HeroSearchViewModel: ObservableObject {
     @Published var error: Error?
     @Published var results: [Hero]?
 
-    let provider: CharactersProvider
+    let provider: HeroesInformationProvider
 
     private var subscriptionToken: AnyCancellable?
 
@@ -29,12 +29,14 @@ final class HeroSearchViewModel: ObservableObject {
         subscriptionToken = nil
     }
 
-    init(provider: CharactersProvider) {
+    init(provider: HeroesInformationProvider) {
         self.provider = provider
         self.state = .empty
         self.query = ""
         self.results = nil
+    }
 
+    func observe() {
         subscriptionToken = $query
             .throttle(for: 1, scheduler: DispatchQueue.main, latest: true)
             .sink { [weak self] in self?.search(query: $0) }
@@ -48,7 +50,7 @@ final class HeroSearchViewModel: ObservableObject {
         }
 
         state = .loading
-        provider.getCharacters(nameStartsWith: query) { [weak self] result in
+        provider.getHeroes(nameStartsWith: query) { [weak self] result in
             switch result {
             case .success(let response):
                 self?.results = response.results
