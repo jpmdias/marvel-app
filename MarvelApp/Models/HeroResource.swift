@@ -9,10 +9,8 @@ extension HeroResource: Decodable {
 
     enum CodingKeys: String, CodingKey {
         case name
-        case uri
+        case uri = "resourceURI"
     }
 }
 
 extension HeroResource: Hashable {}
-
-}

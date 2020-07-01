@@ -4,7 +4,6 @@ protocol CharactersRepository {
     var characters: CurrentValueSubject<Set<Hero>, Never> { get }
 
     func fetch(onFailure: @escaping (Error) -> Void)
-    func fetch(startingWith: String, onFailure: @escaping (Error) -> Void)
     func fetchDetails(withCharacterID id: Int, onFailure: @escaping (Error) -> Void)
 }
 
@@ -23,15 +22,6 @@ final class CharactersRepositoryImpl: CharactersRepository {
 
     func fetch(onFailure: @escaping (Error) -> Void) {
         provider.getAllCharacters(offset: offset) { [weak self] in
-            switch $0 {
-                case .success(let response): self?.store(response: response)
-                case .failure(let error): onFailure(error)
-            }
-        }
-    }
-
-    func fetch(startingWith value: String, onFailure: @escaping (Error) -> Void) {
-        provider.getCharacters(nameStartsWith: value) { [weak self] in
             switch $0 {
                 case .success(let response): self?.store(response: response)
                 case .failure(let error): onFailure(error)
