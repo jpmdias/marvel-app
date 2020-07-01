@@ -3,11 +3,16 @@ import Combine
 
 final class HeroesListViewModel: ObservableObject {
 
+    // Ideally this would have associated values
+    // Swift UI currently doesn't allow "if let" (soon)
+    // conditions on body variable.
+    // And workarounds that use AnyView
+    // reduces performance
     enum ContentState {
         case loading
-        case failed
-        case loaded
-        case search
+        case failed // failed(error)
+        case loaded // loaded(characters)
+        case fetchingMore
     }
 
     // State
@@ -15,41 +20,34 @@ final class HeroesListViewModel: ObservableObject {
     @Published var query: String
     @Published var characters: [Hero]
     @Published var error: Error?
-    @Published var results: [Hero]?
 
     // Properties
-    let repository: CharactersRepository
-    private var subscriptionToken: AnyCancellable?
+    private let repository: CharactersRepository
 
-    deinit {
-        subscriptionToken?.cancel()
-        subscriptionToken = nil
-    }
+    private var cancelBag = Set<AnyCancellable>()
 
     init(repository: CharactersRepository) {
         self.repository = repository
         self.state = .loading
         self.query = ""
         self.characters = []
-        self.results = nil
 
         repository.characters
             .sink { [weak self] characters in
                 guard let self = self else { return }
                 self.characters = Array(characters).sorted(by: \.name)
-                if self.state == .search {
-                    self.search(query: self.query)
-                } else {
-                    self.state = .loaded
-                }
+                self.state = .loaded
             }
+            .store(in: &cancelBag)
 
         fetchData()
     }
 
     func fetchData() {
-        if self.characters.isEmpty {
-            self.state = .loading
+        if characters.isEmpty {
+            state = .loading
+        } else {
+            state = .fetchingMore
         }
         repository.fetch { [weak self] in
             guard let self = self else { return }
@@ -60,23 +58,8 @@ final class HeroesListViewModel: ObservableObject {
         }
     }
 
-    func search(query: String) {
-        guard !query.isEmpty else {
-            state = .loaded
-            results = nil
-            return
-        }
-
-        state = .search
-        repository.fetch(startingWith: query) { _ in }
-        results = characters.filter { $0.name.starts(with: query) }
-    }
-
-    func startObserve() {
-        guard subscriptionToken == nil else { return }
-
-        subscriptionToken = $query
-            .throttle(for: 1, scheduler: DispatchQueue.main, latest: true)
-            .sink { [weak self] in self?.search(query: $0) }
+    func notifyLastRowAppeared() {
+        guard state == .loaded else { return }
+        fetchData()
     }
 }
