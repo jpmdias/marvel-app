@@ -2,7 +2,7 @@ import SwiftUI
 
 struct ErrorRetryView: View {
 
-    let error: Error
+    let contextError: Error?
     let retryAction: (() -> Void)
 
     var body: some View {
@@ -10,7 +10,7 @@ struct ErrorRetryView: View {
             HStack {
                 Spacer()
                 VStack(spacing: 4) {
-                    Text(error.localizedDescription).font(.headline)
+                    Text(contextError?.localizedDescription ?? "An error occured.").font(.headline)
                     Button(action: self.retryAction) {
                         Text("Retry")
                     }

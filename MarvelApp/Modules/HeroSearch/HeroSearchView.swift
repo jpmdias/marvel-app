@@ -15,7 +15,7 @@ struct HeroSearchView: View {
     var failedView: some View {
         Group {
             Spacer()
-            ErrorRetryView(error: viewModel.error!) {
+            ErrorRetryView(contextError: viewModel.error) {
                 self.viewModel.search(query: self.viewModel.query)
             }
             Spacer()

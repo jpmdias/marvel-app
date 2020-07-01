@@ -9,7 +9,7 @@ struct HeroesListView: View {
     }
 
     var failedView: some View {
-        ErrorRetryView(error: viewModel.error!) {
+        ErrorRetryView(contextError: viewModel.error) {
             self.viewModel.fetchData()
         }
     }
