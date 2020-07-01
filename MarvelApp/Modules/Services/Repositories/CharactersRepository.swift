@@ -50,6 +50,6 @@ final class CharactersRepositoryImpl: CharactersRepository {
 
     private func store(response: CharactersResponse) {
         characters.value.formUnion(response.results)
-        offset = response.offset
+        offset += response.count
     }
 }
