@@ -1,0 +1,2547 @@
+{
+    "code": 200,
+    "status": "Ok",
+    "copyright": "© 2020 MARVEL",
+    "attributionText": "Data provided by Marvel. © 2020 MARVEL",
+    "attributionHTML": "<a href=\"http://marvel.com\">Data provided by Marvel. © 2020 MARVEL</a>",
+    "etag": "218995e27b3910696cd1740018d1415422de1d63",
+    "data": {
+        "offset": 0,
+        "limit": 20,
+        "total": 11,
+        "count": 11,
+        "results": [
+            {
+                "id": 1009168,
+                "name": "Banshee",
+                "description": "",
+                "modified": "2013-11-01T16:27:08-0400",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/b/03/52740e4619f54",
+                    "extension": "jpg"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1009168",
+                "comics": {
+                    "available": 178,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009168/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/12676",
+                            "name": "Alpha Flight (1983) #17"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/12754",
+                            "name": "Alpha Flight (1983) #88"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/17735",
+                            "name": "Astonishing X-Men (1995) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/67717",
+                            "name": "Astonishing X-Men (2017) #14"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7553",
+                            "name": "Captain America (1968) #172"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/60569",
+                            "name": "CAPTAIN AMERICA AND THE FALCON: SECRET EMPIRE TPB (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/37881",
+                            "name": "Chaos War: X-Men (2010) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/37882",
+                            "name": "Chaos War: X-Men (2010) #2"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20566",
+                            "name": "Classic X-Men (1986) #12"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20567",
+                            "name": "Classic X-Men (1986) #13"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20570",
+                            "name": "Classic X-Men (1986) #16"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20572",
+                            "name": "Classic X-Men (1986) #18"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20580",
+                            "name": "Classic X-Men (1986) #25"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20590",
+                            "name": "Classic X-Men (1986) #34"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20592",
+                            "name": "Classic X-Men (1986) #36"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8556",
+                            "name": "Earth X (1999) #6"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/4241",
+                            "name": "Earth X (New (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8580",
+                            "name": "Excalibur (1988) #115"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/22807",
+                            "name": "Generation X (1994) #75"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/3463",
+                            "name": "House of M: Uncanny X-Men (Trade Paperback)"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "series": {
+                    "available": 51,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009168/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2116",
+                            "name": "Alpha Flight (1983 - 1994)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23262",
+                            "name": "Astonishing X-Men (2017 - 2018)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3619",
+                            "name": "Astonishing X-Men (1995)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1996",
+                            "name": "Captain America (1968 - 1996)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/22387",
+                            "name": "CAPTAIN AMERICA AND THE FALCON: SECRET EMPIRE TPB (2017)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13588",
+                            "name": "Chaos War: X-Men (2010)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3751",
+                            "name": "Classic X-Men (1986 - 1990)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/378",
+                            "name": "Earth X (1999 - 2000)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1806",
+                            "name": "Earth X (New (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2011",
+                            "name": "Excalibur (1988 - 1998)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/6256",
+                            "name": "Generation X (1994 - 2001)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1412",
+                            "name": "House of M: Uncanny X-Men (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1440",
+                            "name": "MARVEL MASTERWORKS: THE UNCANNY X-MEN VOL. 2 HC (2005)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3460",
+                            "name": "MARVEL MASTERWORKS: THE UNCANNY X-MEN VOL. 6 HC (2008)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/14485",
+                            "name": "Marvel Masterworks: The X-Men Vol. 3 DM Variant TPB (2011 - Present)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/14486",
+                            "name": "Marvel Masterworks: The X-Men Vol. 3 TPB (2011 - Present)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1364",
+                            "name": "Marvel Masterworks: The X-Men Vol. 4 (2004)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/249",
+                            "name": "Marvel Masterworks: The X-Men Vol. III - 2nd Edition (1st) (2003)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1689",
+                            "name": "Marvel Masterworks: The X-Men Vol.6 (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3716",
+                            "name": "Marvel Team-Up (1972 - 1985)"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "stories": {
+                    "available": 200,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009168/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/752",
+                            "name": "Uncanny X-Men (1963) #463",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/753",
+                            "name": "2 of 4 - Season of the Witch",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/755",
+                            "name": "4 of 4 - Season of the Witch (HoM)",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15379",
+                            "name": "Uncanny X-Men (1963) #100",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15380",
+                            "name": "Greater Love Hath No X-Man...",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15382",
+                            "name": "Like a Phoenix, From the Ashes!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15384",
+                            "name": "Who Will Stop the Juggernaut?",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15385",
+                            "name": "Uncanny X-Men (1963) #103",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15386",
+                            "name": "The Fall of the Tower",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15388",
+                            "name": "The Gentleman's Name is Magneto",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15390",
+                            "name": "Phoenix Unleashed!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15392",
+                            "name": "Dark Shroud of the Past !",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15393",
+                            "name": "Uncanny X-Men (1963) #107",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15394",
+                            "name": "Where No X-Man Has Gone Before!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15395",
+                            "name": "Uncanny X-Men (1963) #108",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15396",
+                            "name": "Armageddon Now !",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15397",
+                            "name": "Uncanny X-Men (1963) #109",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15398",
+                            "name": "Home are the Heroes!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15401",
+                            "name": "Uncanny X-Men (1963) #110",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15402",
+                            "name": "The \"X\"-Sanction!",
+                            "type": "interiorStory"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "events": {
+                    "available": 10,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009168/events",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/116",
+                            "name": "Acts of Vengeance!"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/227",
+                            "name": "Age of Apocalypse"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/296",
+                            "name": "Chaos War"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/240",
+                            "name": "Days of Future Present"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/249",
+                            "name": "Fatal Attractions"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/251",
+                            "name": "House of M"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/299",
+                            "name": "Messiah CompleX"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/154",
+                            "name": "Onslaught"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/279",
+                            "name": "X-Men: Second Coming"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/280",
+                            "name": "X-Tinction Agenda"
+                        }
+                    ],
+                    "returned": 10
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/comics/characters/1009168/banshee?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Banshee?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1009168/banshee?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1009596,
+                "name": "Banshee (Theresa Rourke)",
+                "description": "The daughter of former X-Men member Sean Cassidy, a.k.a. Banshee, and Maeve Rourke, Theresa Rourke was raised by her first cousin once removed, mutant terrorist Thomas Cassidy, a.k.a. Black Tom.",
+                "modified": "2011-03-23T17:37:27-0400",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/b/c0/4ce5a1a50e56b",
+                    "extension": "jpg"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1009596",
+                "comics": {
+                    "available": 150,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009596/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7426",
+                            "name": "Cable (1993) #5"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7448",
+                            "name": "Cable (1993) #7"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7459",
+                            "name": "Cable (1993) #8"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7387",
+                            "name": "Cable (1993) #14"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7388",
+                            "name": "Cable (1993) #15"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7452",
+                            "name": "Cable (1993) #73"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20731",
+                            "name": "CLANDESTINE CLASSIC PREMIERE HC (Hardcover)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8473",
+                            "name": "Deadpool (1997) #2"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8484",
+                            "name": "Deadpool (1997) #3"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8495",
+                            "name": "Deadpool (1997) #4"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8506",
+                            "name": "Deadpool (1997) #5"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8465",
+                            "name": "Deadpool (1997) #12"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8466",
+                            "name": "Deadpool (1997) #13"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8476",
+                            "name": "Deadpool (1997) #22"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8493",
+                            "name": "Deadpool (1997) #38"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8513",
+                            "name": "Deadpool (1997) #56"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8527",
+                            "name": "Deadpool (1997) #69"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/24957",
+                            "name": "Deadpool Vol. 1: Secret Invasion (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/10123",
+                            "name": "Marvel Comics Presents (1988) #43"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/17693",
+                            "name": "MARVEL MASTERWORKS: THE UNCANNY X-MEN VOL. 6 HC (Hardcover)"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "series": {
+                    "available": 30,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009596/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1995",
+                            "name": "Cable (1993 - 2002)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3874",
+                            "name": "CLANDESTINE CLASSIC PREMIERE HC (2008)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2005",
+                            "name": "Deadpool (1997 - 2002)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/7713",
+                            "name": "Deadpool Vol. 1: Secret Invasion (2009 - Present)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2039",
+                            "name": "Marvel Comics Presents (1988 - 1995)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3460",
+                            "name": "MARVEL MASTERWORKS: THE UNCANNY X-MEN VOL. 6 HC (2008)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2281",
+                            "name": "New X-Men (2001 - 2004)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1807",
+                            "name": "New X-Men (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/56",
+                            "name": "New X-Men Vol. III: New Worlds (2004)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2059",
+                            "name": "Paradise X (2002 - 2003)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2702",
+                            "name": "PARADISE X VOL. 2 TPB (2007)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2258",
+                            "name": "Uncanny X-Men (1963 - 2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3648",
+                            "name": "What If? (1989 - 1998)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2098",
+                            "name": "X-Factor (1986 - 1998)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1035",
+                            "name": "X-Factor (2005 - 2013)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/6689",
+                            "name": "X-Factor Annual (1986 - 1994)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/5068",
+                            "name": "X-Factor Visionaries: Peter David Vol. 4 (2008)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1882",
+                            "name": "X-Factor: The Longest Night (2007)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3633",
+                            "name": "X-Force (1991 - 2004)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/24198",
+                            "name": "X-Force/Cable Annual (1995)"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "stories": {
+                    "available": 172,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009596/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/4905",
+                            "name": "X-FACTOR (2005) #1",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/4912",
+                            "name": "X-FACTOR (2005) #5",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/19864",
+                            "name": "Kings of Pain Part 3",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/19865",
+                            "name": "Kings of Pain Part 3: Queens of Sacrifice",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/22101",
+                            "name": "Phalanx Covenant: Life Signs Part 1",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/22327",
+                            "name": "Clash Reunion",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/22362",
+                            "name": "Tough Love",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/23343",
+                            "name": "Hello Little Girl... Is Your Father Home?",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24194",
+                            "name": "Fear & Loathing Part 3",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24196",
+                            "name": "Shadows",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24277",
+                            "name": "Sinsearly Yours Sincerely Mine...",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24322",
+                            "name": "Fathers and Sons Act 2: Illuminated Knights",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24331",
+                            "name": "CABLE (1993) #73",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24354",
+                            "name": "Fathers and Sons Part 3: Dayspring",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24495",
+                            "name": "Racing the Night",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24531",
+                            "name": "Deadpool (1997) #12",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24534",
+                            "name": "Deadpool (1997) #13",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24554",
+                            "name": "Deadpool (1997) #2",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24562",
+                            "name": "Deadpool (1997) #22",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24580",
+                            "name": "Deadpool (1997) #3",
+                            "type": "interiorStory"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "events": {
+                    "available": 6,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009596/events",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/227",
+                            "name": "Age of Apocalypse"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/249",
+                            "name": "Fatal Attractions"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/32",
+                            "name": "Kings of Pain"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/154",
+                            "name": "Onslaught"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/269",
+                            "name": "Secret Invasion"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/279",
+                            "name": "X-Men: Second Coming"
+                        }
+                    ],
+                    "returned": 6
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/comics/characters/1009596/banshee_theresa_rourke?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Siryn?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1009596/banshee_theresa_rourke?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1009169,
+                "name": "Baron Strucker",
+                "description": "",
+                "modified": "2012-03-20T12:30:55-0400",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/8/80/4c0041fb5a90d",
+                    "extension": "jpg"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1009169",
+                "comics": {
+                    "available": 45,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009169/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/12848",
+                            "name": "Captain America (2002) #9"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/12818",
+                            "name": "Captain America (2002) #10"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/12826",
+                            "name": "Captain America (2002) #18"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/359",
+                            "name": "Captain America (2002) #19"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/280",
+                            "name": "Captain America (2002) #20"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7512",
+                            "name": "Captain America (1968) #131"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7513",
+                            "name": "Captain America (1968) #132"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7655",
+                            "name": "Captain America (1968) #274"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7775",
+                            "name": "Captain America (1968) #394"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/60570",
+                            "name": "Captain America Epic Collection: Bucky Reborn (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8557",
+                            "name": "Earth X (1999) #7"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/4241",
+                            "name": "Earth X (New (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/38521",
+                            "name": "Fear Itself: The Book of the Skull (2011) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/64780",
+                            "name": "Fury (1994) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/2319",
+                            "name": "Marvel Masterworks: Doctor Strange Vol. (Hardcover)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/2820",
+                            "name": "Marvel Masterworks: Doctor Strange Vol. (Hardcover)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/15516",
+                            "name": "Marvel Super Heroes (1990) #14"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/2371",
+                            "name": "Marvel Visionaries: Chris Claremont (Hardcover)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/21951",
+                            "name": "Moon Knight (2006) #22"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/27746",
+                            "name": "Nick Fury, Agent of S.H.I.E.L.D. (1989) #42"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "series": {
+                    "available": 20,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009169/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1996",
+                            "name": "Captain America (1968 - 1996)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/485",
+                            "name": "Captain America (2002 - 2004)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/22388",
+                            "name": "Captain America Epic Collection: Bucky Reborn (2017)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/378",
+                            "name": "Earth X (1999 - 2000)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1806",
+                            "name": "Earth X (New (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13822",
+                            "name": "Fear Itself: The Book of the Skull (2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23598",
+                            "name": "Fury (1994)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1468",
+                            "name": "Marvel Masterworks: Doctor Strange Vol. (2005)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2301",
+                            "name": "Marvel Super Heroes (1990 - 1993)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1595",
+                            "name": "Marvel Visionaries: Chris Claremont (2005)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/947",
+                            "name": "Moon Knight (2006 - 2009)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/8852",
+                            "name": "Nick Fury, Agent of S.H.I.E.L.D. (1989 - 1992)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/5860",
+                            "name": "Punisher War Journal (1988 - 1995)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23385",
+                            "name": "S.H.I.E.L.D.: Hydra Reborn (2017)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/6796",
+                            "name": "Secret Warriors (2009 - 2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2076",
+                            "name": "Strange Tales (1951 - 1968)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2258",
+                            "name": "Uncanny X-Men (1963 - 2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/25556",
+                            "name": "UNTOLD TALES OF SPIDER-MAN -1 (1997)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2375",
+                            "name": "Wolverine Origins (2006 - 2010)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3870",
+                            "name": "Wolverine: Origins Vol. 4 - Our War Premiere (2008)"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "stories": {
+                    "available": 52,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009169/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/1500",
+                            "name": "Interior #1500",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/3193",
+                            "name": "Interior #3193",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/10293",
+                            "name": "Cover #10293",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17516",
+                            "name": "Captain America (1968) #131",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17517",
+                            "name": "Bucky Reborn",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17518",
+                            "name": "Captain America (1968) #132",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17519",
+                            "name": "The Fearful Secret of Bucky Barnes",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17809",
+                            "name": "Cover #17809",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/18092",
+                            "name": "The Crimson Crusade",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24427",
+                            "name": "Cover #24427",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24429",
+                            "name": "Hydra and Go-Seek",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24932",
+                            "name": "Earth X Chapter Seven",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/25548",
+                            "name": "Captain America (2002) #9",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/25550",
+                            "name": "[untitled]",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/27830",
+                            "name": "Cover #27830",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/27831",
+                            "name": "Gold Rush!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/28046",
+                            "name": "Madripoor Nights",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/31595",
+                            "name": "",
+                            "type": "pinup"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/32970",
+                            "name": "Wolverine Origins (2006) #16",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/33287",
+                            "name": "Wolverine Origins (2006) #18",
+                            "type": "cover"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "events": {
+                    "available": 1,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009169/events",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/318",
+                            "name": "Dark Reign"
+                        }
+                    ],
+                    "returned": 1
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/comics/characters/1009169/baron_strucker?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Baron_Strucker?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1009169/baron_strucker?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1009170,
+                "name": "Baron Zemo (Heinrich Zemo)",
+                "description": "",
+                "modified": "2017-08-24T12:46:19-0400",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/9/60/4c0041f84c9fe",
+                    "extension": "jpg"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1009170",
+                "comics": {
+                    "available": 37,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009170/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7310",
+                            "name": "Avengers (1963) #6"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7321",
+                            "name": "Avengers (1963) #7"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/6953",
+                            "name": "Avengers (1963) #10"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/6940",
+                            "name": "Avengers Annual (1967) #4"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/70388",
+                            "name": "Avengers Undercover: The Complete Collection (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/1428",
+                            "name": "Avengers: Earth's Mightiest Heroes (2004) #3"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/1524",
+                            "name": "Avengers: Earth's Mightiest Heroes (2004) #5"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/1525",
+                            "name": "Avengers: Earth's Mightiest Heroes (2004) #6"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/1668",
+                            "name": "Captain America (2004) #4"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/1870",
+                            "name": "Captain America (2004) #6"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/12848",
+                            "name": "Captain America (2002) #9"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/2420",
+                            "name": "Captain America (2004) #10"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/12818",
+                            "name": "Captain America (2002) #10"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7481",
+                            "name": "Captain America (1968) #100"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/3916",
+                            "name": "Captain America: Winter Soldier Vol. 1 (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/5195",
+                            "name": "Captain America: Winter Soldier Vol. 2 (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8557",
+                            "name": "Earth X (1999) #7"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/4241",
+                            "name": "Earth X (New (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8689",
+                            "name": "Fantastic Four Annual (1963) #11"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/38521",
+                            "name": "Fear Itself: The Book of the Skull (2011) #1"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "series": {
+                    "available": 23,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009170/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1991",
+                            "name": "Avengers (1963 - 1996)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1988",
+                            "name": "Avengers Annual (1967 - 1994)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/25717",
+                            "name": "Avengers Undercover: The Complete Collection (2018)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/724",
+                            "name": "Avengers: Earth's Mightiest Heroes (2004 - 2005)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/832",
+                            "name": "Captain America (2004 - 2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1996",
+                            "name": "Captain America (1968 - 1996)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/485",
+                            "name": "Captain America (2002 - 2004)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1612",
+                            "name": "Captain America: Winter Soldier Vol. 1 (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1613",
+                            "name": "Captain America: Winter Soldier Vol. 2 (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/378",
+                            "name": "Earth X (1999 - 2000)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1806",
+                            "name": "Earth X (New (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2012",
+                            "name": "Fantastic Four Annual (1963 - 1994)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13822",
+                            "name": "Fear Itself: The Book of the Skull (2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1614",
+                            "name": "House of M: World of M (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1507",
+                            "name": "Marvel Masterworks: Captain America Vol. 2 (2005)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3298",
+                            "name": "Marvel Masterworks: Captain America Vol. 2 (0000 - Present)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1390",
+                            "name": "MARVEL MASTERWORKS: THE AVENGERS VOL. 1 HC (2004)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1494",
+                            "name": "MARVEL MASTERWORKS: THE INVINCIBLE IRON MAN VOL. 1 HC (2005)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23793",
+                            "name": "Marvel Universe Avengers: Ultron Revolution (2017 - 2018)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2079",
+                            "name": "Tales of Suspense (1959 - 1968)"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "stories": {
+                    "available": 40,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009170/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/3027",
+                            "name": "Avengers: Earth's Mightiest Heroes (2004) #3",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/3028",
+                            "name": "3 of 8 - 8XLS",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/3031",
+                            "name": "Avengers: Earth's Mightiest Heroes (2004) #5",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/3032",
+                            "name": "5 of 8 - 8XLS",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/3033",
+                            "name": "Avengers: Earth's Mightiest Heroes (2004) #6",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/3034",
+                            "name": "6 of 8 - 8XLS",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/4234",
+                            "name": "4 of 8 - Out of Time",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/4237",
+                            "name": "Cover: Captain America (2004) #6 of 6 - Out of Time",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/4238",
+                            "name": "6 of 6 - Out of Time",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/4246",
+                            "name": "House of M tie-in",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/11992",
+                            "name": "The Claws of the Panther",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/11996",
+                            "name": "The Man Who Lived Twice!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/14442",
+                            "name": "The Avengers Break Up!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15182",
+                            "name": "Masters of Evil!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15204",
+                            "name": "Their Darkest Hour!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/15278",
+                            "name": "Cover #15278",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17441",
+                            "name": "Masters of Evil",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17454",
+                            "name": "Captain America (1968) #100",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17455",
+                            "name": "This Monster Unmasked",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24932",
+                            "name": "Earth X Chapter Seven",
+                            "type": "interiorStory"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "events": {
+                    "available": 1,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009170/events",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/251",
+                            "name": "House of M"
+                        }
+                    ],
+                    "returned": 1
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/comics/characters/1009170/baron_zemo_heinrich_zemo?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Baron_Zemo_(Heinrich_Zemo)?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1009170/baron_zemo_heinrich_zemo?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1010906,
+                "name": "Baron Zemo (Helmut Zemo)",
+                "description": "",
+                "modified": "2011-02-24T13:21:20-0500",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/5/a0/4c0035890fb0a",
+                    "extension": "jpg"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1010906",
+                "comics": {
+                    "available": 30,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1010906/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7659",
+                            "name": "Captain America (1968) #278"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7739",
+                            "name": "Captain America (1968) #358"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7740",
+                            "name": "Captain America (1968) #359"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7741",
+                            "name": "Captain America (1968) #360"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7742",
+                            "name": "Captain America (1968) #361"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7743",
+                            "name": "Captain America (1968) #362"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/33346",
+                            "name": "Captain America (2004) #606 (HEROIC AGE VARIANT)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/35416",
+                            "name": "Captain America (2004) #609 (WOMEN OF MARVEL VARIANT)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/50522",
+                            "name": "Captain America & Citizen V Annual (1998) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/57876",
+                            "name": "Captain America: Steve Rogers (2016) #11"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/38521",
+                            "name": "Fear Itself: The Book of the Skull (2011) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/38152",
+                            "name": "Hawkeye: Blindspot (2011) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/38153",
+                            "name": "Hawkeye: Blindspot (2011) #2"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/38155",
+                            "name": "Hawkeye: Blindspot (2011) #3"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/38154",
+                            "name": "Hawkeye: Blindspot (2011) #4"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/46177",
+                            "name": "Indestructible Hulk (2012) #9"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/46178",
+                            "name": "Indestructible Hulk (2012) #10"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/65360",
+                            "name": "Marvel Universe Avengers: Ultron Revolution (2017) #5"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/66779",
+                            "name": "Marvel Universe Avengers: Ultron Revolution (2017) #9"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/69225",
+                            "name": "Old Man Hawkeye (2018) #11"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "series": {
+                    "available": 14,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1010906/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/832",
+                            "name": "Captain America (2004 - 2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1996",
+                            "name": "Captain America (1968 - 1996)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/18883",
+                            "name": "Captain America & Citizen V Annual (1998)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/21098",
+                            "name": "Captain America: Steve Rogers (2016 - 2017)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13822",
+                            "name": "Fear Itself: The Book of the Skull (2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13731",
+                            "name": "Hawkeye: Blindspot (2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/16583",
+                            "name": "Indestructible Hulk (2012 - 2014)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23793",
+                            "name": "Marvel Universe Avengers: Ultron Revolution (2017 - 2018)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23857",
+                            "name": "Old Man Hawkeye (2018)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23020",
+                            "name": "Secret Empire (2017)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/25498",
+                            "name": "The Punisher (2018 - Present)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/18527",
+                            "name": "Thunderbolts (2006 - 2012)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2296",
+                            "name": "Thunderbolts (1997 - 2003)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1873",
+                            "name": "Thunderbolts Presents: Zemo - Born Better (2007)"
+                        }
+                    ],
+                    "returned": 14
+                },
+                "stories": {
+                    "available": 32,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1010906/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/7946",
+                            "name": "Cover #7946",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/7948",
+                            "name": "2 of 4 - 4XLS",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/8405",
+                            "name": "3 of 4 - 4XLS",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/8714",
+                            "name": "4 of 4 - 4XLS",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17819",
+                            "name": "Cover #17819",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17986",
+                            "name": "Captain America (1968) #358",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17989",
+                            "name": "Captain America (1968) #359",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17992",
+                            "name": "Captain America (1968) #360",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17995",
+                            "name": "Captain America (1968) #361",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17998",
+                            "name": "Captain America (1968) #362",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/31031",
+                            "name": "Cover #31031",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/67364",
+                            "name": "Thunderbolts 16 cover",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/67365",
+                            "name": "Thunderbolts 17 cover",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/83846",
+                            "name": "Hawkeye: Blind Spot (2011) #3",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/84205",
+                            "name": "Hawkeye: Blind Spot #1 ",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/85243",
+                            "name": "Hawkeye: Blind Spot #2 ",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/88754",
+                            "name": "Hawkeye: Blind Spot (2011) #4",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/90107",
+                            "name": "Fear Itself: The Book of the Skull (2011) #1",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/90135",
+                            "name": "Thunderbolts (2011) #1",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/94772",
+                            "name": "Captain America (2004) #606, HEROIC AGE VARIANT",
+                            "type": "cover"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "events": {
+                    "available": 0,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1010906/events",
+                    "items": [],
+                    "returned": 0
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/comics/characters/1010906/baron_zemo_helmut_zemo?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Baron_Zemo_(Helmut_Zemo)?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1010906/baron_zemo_helmut_zemo?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1011137,
+                "name": "Baroness S'Bak",
+                "description": "",
+                "modified": "1969-12-31T19:00:00-0500",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/b/40/image_not_available",
+                    "extension": "jpg"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1011137",
+                "comics": {
+                    "available": 1,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1011137/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/4110",
+                            "name": "Annihilation: Super-Skrull (2006) #1"
+                        }
+                    ],
+                    "returned": 1
+                },
+                "series": {
+                    "available": 1,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1011137/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1080",
+                            "name": "Annihilation: Super-Skrull (2006)"
+                        }
+                    ],
+                    "returned": 1
+                },
+                "stories": {
+                    "available": 1,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1011137/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/5941",
+                            "name": "Annihilation: Super-Skrull (2006) #1",
+                            "type": "cover"
+                        }
+                    ],
+                    "returned": 1
+                },
+                "events": {
+                    "available": 1,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1011137/events",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/229",
+                            "name": "Annihilation"
+                        }
+                    ],
+                    "returned": 1
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/comics/characters/1011137/baroness_sbak?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Baroness_S%27Bak?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1011137/baroness_sbak?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1011354,
+                "name": "Barracuda",
+                "description": "",
+                "modified": "1969-12-31T19:00:00-0500",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/b/40/image_not_available",
+                    "extension": "jpg"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1011354",
+                "comics": {
+                    "available": 5,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1011354/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/69326",
+                            "name": "Punisher Max By Garth Ennis Omnibus Vol. 2 (Hardcover)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/41071",
+                            "name": "Punisher Max Vol. 6: Barracuda (Reprint) (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/26165",
+                            "name": "Punisher Noir (2009) #2"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/26167",
+                            "name": "Punisher Noir (2009) #3"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/28034",
+                            "name": "XXL Eminem/Punisher (2009) #1"
+                        }
+                    ],
+                    "returned": 5
+                },
+                "series": {
+                    "available": 4,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1011354/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/25298",
+                            "name": "Punisher Max By Garth Ennis Omnibus Vol. 2 (2018)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/15267",
+                            "name": "Punisher Max Vol. 6: Barracuda (Reprint) (2011 - Present)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/8201",
+                            "name": "Punisher Noir (2009 - 2010)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/8995",
+                            "name": "XXL Eminem/Punisher (2009)"
+                        }
+                    ],
+                    "returned": 4
+                },
+                "stories": {
+                    "available": 5,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1011354/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/57624",
+                            "name": "Punisher Noir (2009) #2",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/57628",
+                            "name": "Punisher Noir (2009) #3",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/68726",
+                            "name": "Eminem/Punisher (2009) #1",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/93002",
+                            "name": "Interior #93002",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/152562",
+                            "name": "cover from PUNISHER MAX BY GARTH ENNIS OMNIBUS VOL. 2 HC (2018) #2",
+                            "type": "cover"
+                        }
+                    ],
+                    "returned": 5
+                },
+                "events": {
+                    "available": 0,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1011354/events",
+                    "items": [],
+                    "returned": 0
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/comics/characters/1011354/barracuda?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Barracuda_(mercenary)?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1011354/barracuda?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1009550,
+                "name": "Bart Rozum",
+                "description": "",
+                "modified": "1969-12-31T19:00:00-0500",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/b/40/image_not_available",
+                    "extension": "jpg"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1009550",
+                "comics": {
+                    "available": 0,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009550/comics",
+                    "items": [],
+                    "returned": 0
+                },
+                "series": {
+                    "available": 0,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009550/series",
+                    "items": [],
+                    "returned": 0
+                },
+                "stories": {
+                    "available": 0,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009550/stories",
+                    "items": [],
+                    "returned": 0
+                },
+                "events": {
+                    "available": 0,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009550/events",
+                    "items": [],
+                    "returned": 0
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/characters/2752/bart_rozum?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1009550/bart_rozum?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1009171,
+                "name": "Bastion",
+                "description": "",
+                "modified": "2013-10-24T13:07:45-0400",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/d/80/52695253215f4",
+                    "extension": "jpg"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1009171",
+                "comics": {
+                    "available": 37,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009171/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7422",
+                            "name": "Cable (1993) #46"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7423",
+                            "name": "Cable (1993) #47"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/65952",
+                            "name": "Cable/Machine Man Annual (1998) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/65120",
+                            "name": "Cable: The Hellfire Hunt (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8584",
+                            "name": "Excalibur (1988) #119"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/65953",
+                            "name": "Machine Man/Bastion Annual (1998) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/13682",
+                            "name": "Uncanny X-Men (1963)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/13875",
+                            "name": "Uncanny X-Men (1963) #334"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/13878",
+                            "name": "Uncanny X-Men (1963) #337"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/13880",
+                            "name": "Uncanny X-Men (1963) #339"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/13884",
+                            "name": "Uncanny X-Men (1963) #343"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/13887",
+                            "name": "Uncanny X-Men (1963) #346"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/13923",
+                            "name": "Uncanny X-Men (1963) #382"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/23500",
+                            "name": "X-51 (1999) #12"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/12205",
+                            "name": "X-Factor (1986) #127"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20704",
+                            "name": "X-Force (2008) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/20895",
+                            "name": "X-Force (2008) #2"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/21244",
+                            "name": "X-Force (2008) #4"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/21561",
+                            "name": "X-Force (2008) #5"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/21757",
+                            "name": "X-Force (2008) #6"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "series": {
+                    "available": 20,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009171/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1995",
+                            "name": "Cable (1993 - 2002)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23926",
+                            "name": "Cable/Machine Man Annual (1998)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23685",
+                            "name": "Cable: The Hellfire Hunt (2017)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2011",
+                            "name": "Excalibur (1988 - 1998)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23927",
+                            "name": "Machine Man/Bastion Annual (1998)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2258",
+                            "name": "Uncanny X-Men (1963 - 2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/6688",
+                            "name": "X-51 (1999 - 2000)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2098",
+                            "name": "X-Factor (1986 - 1998)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3633",
+                            "name": "X-Force (1991 - 2004)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3839",
+                            "name": "X-Force (2008 - 2010)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2265",
+                            "name": "X-Men (1991 - 2001)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/26097",
+                            "name": "X-Men Annual (2000)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3637",
+                            "name": "X-Men Unlimited (1993 - 2003)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23018",
+                            "name": "X-Men: Blue (2017 - 2018)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/9359",
+                            "name": "X-Men: Second Coming (2010)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13833",
+                            "name": "X-Men: Second Coming (2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/9808",
+                            "name": "X-Men: Second Coming - Revelations: Blind Science (2010)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13832",
+                            "name": "X-Men: Second Coming Revelations (2011)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/6430",
+                            "name": "X-Men: The Complete Onslaught Epic Book 4 (2008 - Present)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3284",
+                            "name": "X-Men: The Complete Onslaught Epic Vol. 1 TPB (2007)"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "stories": {
+                    "available": 37,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009171/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/22150",
+                            "name": "Darker Destiny",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/22448",
+                            "name": "Preludes & Nightmares!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24268",
+                            "name": "Target: Bastion",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24270",
+                            "name": "Cover #24270",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/27786",
+                            "name": "Operation Zero Tolerance Interview",
+                            "type": "text article"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/28182",
+                            "name": "Dark Horizon",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/28192",
+                            "name": "Know Thy Enemy",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/28197",
+                            "name": "Fight And Flight",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/28209",
+                            "name": "Where No X-Man Has Gone Before!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/28216",
+                            "name": "The Story Of The Year!",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/28311",
+                            "name": "Lost Souls",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/29112",
+                            "name": "I Had a Dream",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/29113",
+                            "name": "Operation Zero Tolerance Interview",
+                            "type": "text article"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/29265",
+                            "name": "Games of Deceit & Death Part 3",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/29271",
+                            "name": "On the Verge of Extinction !",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/29275",
+                            "name": "Operation Zero Tolerance: The Conclusion",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/38359",
+                            "name": "Roadside Attractions",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/38490",
+                            "name": "Adrift",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/38522",
+                            "name": "Primal",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/44404",
+                            "name": "Angels and Demons 1 of 6",
+                            "type": "interiorStory"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "events": {
+                    "available": 2,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009171/events",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/154",
+                            "name": "Onslaught"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/events/279",
+                            "name": "X-Men: Second Coming"
+                        }
+                    ],
+                    "returned": 2
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/comics/characters/1009171/bastion?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Bastion?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1009171/bastion?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1009172,
+                "name": "Batroc the Leaper",
+                "description": "",
+                "modified": "2011-03-03T11:45:12-0500",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/c/80/4ce59eb840da5",
+                    "extension": "gif"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1009172",
+                "comics": {
+                    "available": 30,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009172/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/12800",
+                            "name": "Captain America (1998) #4"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7486",
+                            "name": "Captain America (1968) #105"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7511",
+                            "name": "Captain America (1968) #130"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7530",
+                            "name": "Captain America (1968) #149"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7739",
+                            "name": "Captain America (1968) #358"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7740",
+                            "name": "Captain America (1968) #359"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7741",
+                            "name": "Captain America (1968) #360"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7742",
+                            "name": "Captain America (1968) #361"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7743",
+                            "name": "Captain America (1968) #362"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7792",
+                            "name": "Captain America (1968) #411"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7793",
+                            "name": "Captain America (1968) #412"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/7794",
+                            "name": "Captain America (1968) #413"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/36945",
+                            "name": "Captain America and Batroc (2010) #1"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/62119",
+                            "name": "Captain America and the Avengers: The Complete Collection (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/40528",
+                            "name": "Captain America and Bucky (2011) #634"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/40538",
+                            "name": "Captain America and Bucky (2011) #635"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/37570",
+                            "name": "Captain America: Allies & Enemies (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/60572",
+                            "name": "CAPTAIN AMERICA: MARVEL KNIGHTS VOL. 2 TPB (Trade Paperback)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/8474",
+                            "name": "Deadpool (1997) #20"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/42697",
+                            "name": "Gambit (2012) #9"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "series": {
+                    "available": 15,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009172/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1996",
+                            "name": "Captain America (1968 - 1996)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1997",
+                            "name": "Captain America (1998 - 2002)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13194",
+                            "name": "Captain America and Batroc (2010)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/16325",
+                            "name": "Captain America and Bucky (2011 - 2012)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/22747",
+                            "name": "Captain America and the Avengers: The Complete Collection (2017)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13504",
+                            "name": "Captain America: Allies & Enemies (2010)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/22390",
+                            "name": "CAPTAIN AMERICA: MARVEL KNIGHTS VOL. 2 TPB (2017)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/2005",
+                            "name": "Deadpool (1997 - 2002)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/16287",
+                            "name": "Gambit (2012 - 2013)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/24156",
+                            "name": "Gwenpool, The Unbelievable Vol. 5: Lost In The Plot (2018)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/13787",
+                            "name": "Hawkeye: Blind Spot TPB (2011 - Present)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/1694",
+                            "name": "Marvel Masterworks: Captain America Vol. 3 (2006)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/23786",
+                            "name": "Punisher Epic Collection: Capital Punishment (2017)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/21468",
+                            "name": "The Punisher (1987 - 1995)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/21490",
+                            "name": "The Unbelievable Gwenpool (2016 - 2018)"
+                        }
+                    ],
+                    "returned": 15
+                },
+                "stories": {
+                    "available": 36,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009172/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17464",
+                            "name": "Captain America (1968) #105",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17465",
+                            "name": "In the Name of Batroc",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17514",
+                            "name": "CAPTAIN AMERICA (1968) #130",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17553",
+                            "name": "CAPTAIN AMERICA (1968) #149",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17986",
+                            "name": "Captain America (1968) #358",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17989",
+                            "name": "Captain America (1968) #359",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17992",
+                            "name": "Captain America (1968) #360",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17995",
+                            "name": "Captain America (1968) #361",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/17998",
+                            "name": "Captain America (1968) #362",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/18142",
+                            "name": "Captain America (1968) #411",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/18143",
+                            "name": "The Arena",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/18144",
+                            "name": "Captain America (1968) #412",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/18145",
+                            "name": "Disguise the Limit",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/18146",
+                            "name": "Captain America (1968) #413",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/18147",
+                            "name": "Hostile Takeover",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/24556",
+                            "name": "Deadpool (1997) #20",
+                            "type": "interiorStory"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/67177",
+                            "name": "Captain America (1998) #4",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/81931",
+                            "name": "Batroc (2010) #1",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/83065",
+                            "name": "Cover #83065",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/91269",
+                            "name": "Hawkeye: Blind Spot TPB",
+                            "type": "interiorStory"
+                        }
+                    ],
+                    "returned": 20
+                },
+                "events": {
+                    "available": 0,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009172/events",
+                    "items": [],
+                    "returned": 0
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/comics/characters/1009172/batroc_the_leaper?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Batroc_(Georges_Batroc)?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1009172/batroc_the_leaper?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            },
+            {
+                "id": 1009173,
+                "name": "Battering Ram",
+                "description": "",
+                "modified": "1969-12-31T19:00:00-0500",
+                "thumbnail": {
+                    "path": "http://i.annihil.us/u/prod/marvel/i/mg/f/60/4c002e0305708",
+                    "extension": "gif"
+                },
+                "resourceURI": "http://gateway.marvel.com/v1/public/characters/1009173",
+                "comics": {
+                    "available": 2,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009173/comics",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/17961",
+                            "name": "X-Force (1991) #116"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/comics/1028",
+                            "name": "X-Force: Famous, Mutant & Mortal (Hardcover)"
+                        }
+                    ],
+                    "returned": 2
+                },
+                "series": {
+                    "available": 2,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009173/series",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/3633",
+                            "name": "X-Force (1991 - 2004)"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/series/88",
+                            "name": "X-Force: Famous, Mutant & Mortal (2003)"
+                        }
+                    ],
+                    "returned": 2
+                },
+                "stories": {
+                    "available": 2,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009173/stories",
+                    "items": [
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/38198",
+                            "name": "Cover #38198",
+                            "type": "cover"
+                        },
+                        {
+                            "resourceURI": "http://gateway.marvel.com/v1/public/stories/38199",
+                            "name": "Exit Wounds",
+                            "type": "interiorStory"
+                        }
+                    ],
+                    "returned": 2
+                },
+                "events": {
+                    "available": 0,
+                    "collectionURI": "http://gateway.marvel.com/v1/public/characters/1009173/events",
+                    "items": [],
+                    "returned": 0
+                },
+                "urls": [
+                    {
+                        "type": "detail",
+                        "url": "http://marvel.com/characters/2685/battering_ram?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "wiki",
+                        "url": "http://marvel.com/universe/Battering_Ram?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    },
+                    {
+                        "type": "comiclink",
+                        "url": "http://marvel.com/comics/characters/1009173/battering_ram?utm_campaign=apiRef&utm_source=dbba7316727023def630381a3564ff36"
+                    }
+                ]
+            }
+        ]
+    }
+}

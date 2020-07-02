@@ -5,10 +5,10 @@ struct HeroesInformationProviderStub: HeroesInformationProvider {
     }
     
     func getHeroes(nameStartsWith query: String, completion: @escaping (Result<HeroesResponse, Error>) -> Void) {
-        completion(.failure(APIError.decodeError))
+        completion(.success(HeroesResponse.stub(resourceName: "characters_search")))
     }
     
     func getHeroDetails(characterID id: Int, completion: @escaping (Result<HeroesResponse, Error>) -> Void) {
-        completion(.failure(APIError.decodeError))
+        completion(.success(HeroesResponse.stub(resourceName: "character_details")))
     }
 }

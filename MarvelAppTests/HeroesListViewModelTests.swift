@@ -1,15 +1,14 @@
 //
-//  MarvelAppTests.swift
+//  HeroesListViewModelTests.swift
 //  MarvelAppTests
 //
-//  Created by user176343 on 6/28/20.
+//  Created by user176343 on 7/2/20.
 //  Copyright © 2020 jpmdias. All rights reserved.
 //
 
 import XCTest
-@testable import MarvelApp
 
-class MarvelAppTests: XCTestCase {
+class HeroesListViewModelTests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.

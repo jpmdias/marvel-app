@@ -24,7 +24,7 @@ struct ErrorRetryView: View {
 }
 
 #if DEBUG
-struct RetryView_Previews: PreviewProvider {
+struct ErrorRetryView_Previews: PreviewProvider {
     static var previews: some View {
         ErrorRetryView(contextError: APIError.invalidURL, retryAction: {})
     }

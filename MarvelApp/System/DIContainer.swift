@@ -3,7 +3,7 @@ import Combine
 
 struct DIContainer: EnvironmentKey {
     
-    let provider: ServiceAPI
+    let provider: HeroesInformationProvider
     let heroesRepository: HeroesRepository
     let favouritesRepository: FavouriteHeroesRepository
     
@@ -12,7 +12,7 @@ struct DIContainer: EnvironmentKey {
     static var stub: DIContainer {
         let stubProvider = HeroesInformationProviderStub()
         return DIContainer(
-            provider: ServiceAPI(session: URLSession.shared),
+            provider: stubProvider,
             heroesRepository: HeroesRepositoryImpl(provider: stubProvider),
             favouritesRepository: FavouriteHeroesRepositoryImpl()
         )

@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		D406768724AD9A9300B1D027 /* HeroSearchViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D406768624AD9A9300B1D027 /* HeroSearchViewModelTests.swift */; };
+		D406768924AD9EDC00B1D027 /* HeroDetailsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D406768824AD9EDC00B1D027 /* HeroDetailsViewModelTests.swift */; };
+		D406768B24ADA25F00B1D027 /* HeroesListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D406768A24ADA25F00B1D027 /* HeroesListViewModelTests.swift */; };
 		D42A141224AADC04005F8E74 /* ErrorRetryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D42A141124AADC04005F8E74 /* ErrorRetryView.swift */; };
 		D42A141424AAF497005F8E74 /* Sequence+KeyPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = D42A141324AAF497005F8E74 /* Sequence+KeyPath.swift */; };
 		D43BF4E924A94A5D00997F5B /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF4E824A94A5D00997F5B /* SceneDelegate.swift */; };
@@ -14,7 +17,6 @@
 		D43BF4ED24A94A5E00997F5B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D43BF4EC24A94A5E00997F5B /* Assets.xcassets */; };
 		D43BF4F024A94A5E00997F5B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D43BF4EF24A94A5E00997F5B /* Preview Assets.xcassets */; };
 		D43BF4F324A94A5E00997F5B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D43BF4F124A94A5E00997F5B /* LaunchScreen.storyboard */; };
-		D43BF4FE24A94A5E00997F5B /* MarvelAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF4FD24A94A5E00997F5B /* MarvelAppTests.swift */; };
 		D43BF51824A95D6200997F5B /* ServiceAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BF51724A95D6200997F5B /* ServiceAPI.swift */; };
 		D46C8EE224AD2DCC00FA22F6 /* FavouriteHeroesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D46C8EE124AD2DCC00FA22F6 /* FavouriteHeroesRepository.swift */; };
 		D46C8EE424AD456A00FA22F6 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D46C8EE324AD456A00FA22F6 /* DIContainer.swift */; };
@@ -38,6 +40,8 @@
 		D4BFBA2124AC1BDE00D9E5D0 /* HeroSearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4BFBA2024AC1BDE00D9E5D0 /* HeroSearchViewModel.swift */; };
 		D4BFBA2324AC3C9900D9E5D0 /* HeroDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4BFBA2224AC3C9900D9E5D0 /* HeroDetailsViewModel.swift */; };
 		D4F8C6E624AD875D00694DB5 /* LazyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4F8C6E524AD875D00694DB5 /* LazyView.swift */; };
+		D4F8C6ED24AD96BF00694DB5 /* character_details.json in Resources */ = {isa = PBXBuildFile; fileRef = D4F8C6EC24AD96BF00694DB5 /* character_details.json */; };
+		D4F8C6EF24AD979800694DB5 /* characters_search.json in Resources */ = {isa = PBXBuildFile; fileRef = D4F8C6EE24AD979800694DB5 /* characters_search.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -51,6 +55,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		D406768624AD9A9300B1D027 /* HeroSearchViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroSearchViewModelTests.swift; sourceTree = "<group>"; };
+		D406768824AD9EDC00B1D027 /* HeroDetailsViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroDetailsViewModelTests.swift; sourceTree = "<group>"; };
+		D406768A24ADA25F00B1D027 /* HeroesListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroesListViewModelTests.swift; sourceTree = "<group>"; };
 		D42A141124AADC04005F8E74 /* ErrorRetryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorRetryView.swift; sourceTree = "<group>"; };
 		D42A141324AAF497005F8E74 /* Sequence+KeyPath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sequence+KeyPath.swift"; sourceTree = "<group>"; };
 		D43BF4E324A94A5D00997F5B /* MarvelApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MarvelApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -61,7 +68,6 @@
 		D43BF4F224A94A5E00997F5B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		D43BF4F424A94A5E00997F5B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D43BF4F924A94A5E00997F5B /* MarvelAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MarvelAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		D43BF4FD24A94A5E00997F5B /* MarvelAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarvelAppTests.swift; sourceTree = "<group>"; };
 		D43BF4FF24A94A5E00997F5B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D43BF51724A95D6200997F5B /* ServiceAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceAPI.swift; sourceTree = "<group>"; };
 		D46C8EE124AD2DCC00FA22F6 /* FavouriteHeroesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavouriteHeroesRepository.swift; sourceTree = "<group>"; };
@@ -86,6 +92,8 @@
 		D4BFBA2024AC1BDE00D9E5D0 /* HeroSearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroSearchViewModel.swift; sourceTree = "<group>"; };
 		D4BFBA2224AC3C9900D9E5D0 /* HeroDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroDetailsViewModel.swift; sourceTree = "<group>"; };
 		D4F8C6E524AD875D00694DB5 /* LazyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LazyView.swift; sourceTree = "<group>"; };
+		D4F8C6EC24AD96BF00694DB5 /* character_details.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = character_details.json; sourceTree = "<group>"; };
+		D4F8C6EE24AD979800694DB5 /* characters_search.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = characters_search.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -141,8 +149,10 @@
 		D43BF4FC24A94A5E00997F5B /* MarvelAppTests */ = {
 			isa = PBXGroup;
 			children = (
-				D43BF4FD24A94A5E00997F5B /* MarvelAppTests.swift */,
 				D43BF4FF24A94A5E00997F5B /* Info.plist */,
+				D406768624AD9A9300B1D027 /* HeroSearchViewModelTests.swift */,
+				D406768824AD9EDC00B1D027 /* HeroDetailsViewModelTests.swift */,
+				D406768A24ADA25F00B1D027 /* HeroesListViewModelTests.swift */,
 			);
 			path = MarvelAppTests;
 			sourceTree = "<group>";
@@ -279,6 +289,8 @@
 			isa = PBXGroup;
 			children = (
 				D49AAAEB24A99BE5006A53EB /* characters_response.json */,
+				D4F8C6EC24AD96BF00694DB5 /* character_details.json */,
+				D4F8C6EE24AD979800694DB5 /* characters_search.json */,
 			);
 			path = Mock;
 			sourceTree = "<group>";
@@ -381,7 +393,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D4F8C6ED24AD96BF00694DB5 /* character_details.json in Resources */,
 				D43BF4F324A94A5E00997F5B /* LaunchScreen.storyboard in Resources */,
+				D4F8C6EF24AD979800694DB5 /* characters_search.json in Resources */,
 				D43BF4F024A94A5E00997F5B /* Preview Assets.xcassets in Resources */,
 				D49AAAE124A98459006A53EB /* APIConfiguration.plist in Resources */,
 				D49AAAEC24A99BE5006A53EB /* characters_response.json in Resources */,
@@ -435,7 +449,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D43BF4FE24A94A5E00997F5B /* MarvelAppTests.swift in Sources */,
+				D406768724AD9A9300B1D027 /* HeroSearchViewModelTests.swift in Sources */,
+				D406768924AD9EDC00B1D027 /* HeroDetailsViewModelTests.swift in Sources */,
+				D406768B24ADA25F00B1D027 /* HeroesListViewModelTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
