@@ -2,7 +2,7 @@ import Foundation
 
 struct AppEnvironment {
     let container: DIContainer
-
+    
     static func build() -> AppEnvironment {
         let session = makeURLSession()
         let provider = ServiceAPI(session: session)
@@ -13,7 +13,7 @@ struct AppEnvironment {
         )
         return AppEnvironment(container: container)
     }
-
+    
     private static func makeURLSession() -> URLSession {
         let configuration = URLSessionConfiguration.default
         configuration.timeoutIntervalForRequest = 60

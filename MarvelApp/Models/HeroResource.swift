@@ -6,7 +6,7 @@ struct HeroResource {
 }
 
 extension HeroResource: Decodable {
-
+    
     enum CodingKeys: String, CodingKey {
         case name
         case uri = "resourceURI"

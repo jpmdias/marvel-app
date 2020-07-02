@@ -23,9 +23,9 @@ final class HeroDetailsViewModel: ObservableObject {
     }
 
     @Published var state: ContentState
-    @Published var heroDetails: HeroDetails?
-    @Published var error: Error?
     @Published var isFavourite: Bool
+    var heroDetails: HeroDetails?
+    var error: Error?
 
     let container: DIContainer
     private let heroID: Int
@@ -41,18 +41,15 @@ final class HeroDetailsViewModel: ObservableObject {
     }
 
     func observe() {
+        if heroDetails == nil {
+            getHeroDetails()
+        }
+
         guard cancelBag.isEmpty else { return }
 
         container.favouritesRepository.favourites
             .map { $0.values.contains(self.heroID) }
             .sink { [weak self] value in self?.isFavourite = value }
-            .store(in: &cancelBag)
-
-        container.heroesRepository.heroes
-            .sink { [weak self] _ in
-                guard self?.heroDetails == nil && self?.state == .loading else { return }
-                self?.buildHeroDetails()
-            }
             .store(in: &cancelBag)
     }
 
@@ -64,28 +61,39 @@ final class HeroDetailsViewModel: ObservableObject {
         )
     }
 
-    func buildHeroDetails() {
-        guard
-            let hero = container.heroesRepository.heroes.value.first(where: { $0.id == heroID })
-        else {
-            return fetchDetails()
+    func getHeroDetails() {
+        if
+            let hero = container.heroesRepository.heroes.value
+                .first(where: { $0.id == heroID })
+        {
+            heroDetails = buildDetails(for: hero)
+            state = .loaded
+        } else {
+            fetchDetails()
         }
-        
-        heroDetails = HeroDetails(
+    }
+
+    private func buildDetails(for hero: Hero) -> HeroDetails {
+        HeroDetails(
             name: hero.name,
             comics: hero.comics.map(\.name).suffix(3),
             events: hero.events.map(\.name).suffix(3),
             stories: hero.stories.map(\.name).suffix(3),
             series: hero.series.map(\.name).suffix(3)
         )
-        state = .loaded
     }
 
     private func fetchDetails() {
         state = .loading
-        container.heroesRepository.fetchDetails(forCharacter: heroID) { [weak self] error in
-            self?.error = error
-            self?.state = .failed
+        container.provider.getHeroDetails(characterID: heroID) { [weak self] result in
+            switch result {
+                case .success(let response):
+                    self?.heroDetails = self?.buildDetails(for: response.results[0])
+                    self?.state = .loaded
+                case .failure(let error):
+                    self?.error = error
+                    self?.state = .failed
+            }
         }
     }
 

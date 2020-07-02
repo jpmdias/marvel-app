@@ -4,6 +4,30 @@ struct HeroesListView: View {
 
     @ObservedObject private(set) var viewModel: HeroesListViewModel
 
+    var body: some View {
+        NavigationView {
+            VStack {
+                if viewModel.state == .loading {
+                    loadingView
+                } else if viewModel.state == .failed {
+                    failedView
+                } else {
+                    List {
+                        if !viewModel.favourites.isEmpty {
+                            favouritesView
+                        }
+                        charactersView
+                    }
+                }
+            }
+            .navigationBarTitle("Marvel Heroes")
+            .navigationBarItems(trailing: searchButton)
+            .onAppear {
+                self.viewModel.observe()
+            }
+        }
+    }
+
     var loadingView: some View {
         ActivityIndicatorView()
     }
@@ -22,48 +46,52 @@ struct HeroesListView: View {
         }
     }
 
-    var searchButton: some View {
-        NavigationLink(destination: AppBuilder.makeHeroSearchView(container: viewModel.container)) {
-            Image(systemName: "magnifyingglass")
-                .imageScale(.large)
+    var favouritesView: some View {
+        Section(header: Text("Favourites")) {
+            ForEach(viewModel.favourites) { favourite in
+                NavigationLink(
+                    destination: LazyView(AppBuilder.makeHeroDetailsView(
+                        container: self.viewModel.container,
+                        heroID: favourite.id
+                    ))
+                ) {
+                    Text(favourite.name)
+                }
+            }
         }
     }
 
-    var body: some View {
-        NavigationView {
-            VStack {
-                if viewModel.state == .loading {
-                    loadingView
-                } else if viewModel.state == .failed {
-                    failedView
-                } else {
-                    List {
-                        Section(header:
-                            Text("Characters"),
-                                footer:
-                            Group {
-                                if viewModel.state == .fetchingMore {
-                                    fetchingMoreView
-                                }
-                            }
-                        ) {
-                            ForEach(viewModel.heroes) { hero in
-                                NavigationLink(destination: AppBuilder.makeHeroDetailsView(container: self.viewModel.container, heroID: hero.id)) {
-                                    Text(hero.name)
-                                }
-                                .onAppear {
-                                    if self.viewModel.heroes.last?.id == hero.id {
-                                        self.viewModel.notifyLastRowAppeared()
-                                    }
-                                }
-                            }
-                        }
+    var charactersView: some View {
+        Section(header:
+            Text("Characters"),
+                footer:
+            Group {
+                if viewModel.state == .fetchingMore {
+                    fetchingMoreView
+                }
+            }
+        ) {
+            ForEach(viewModel.heroes) { hero in
+                NavigationLink(
+                    destination: LazyView(AppBuilder.makeHeroDetailsView(
+                        container: self.viewModel.container,
+                        heroID: hero.id))
+                ) {
+                    Text(hero.name)
+                }
+                .onAppear {
+                    if self.viewModel.heroes.last?.id == hero.id {
+                        self.viewModel.notifyLastRowAppeared()
                     }
                 }
-
             }
-            .navigationBarTitle("Marvel Heroes")
-            .navigationBarItems(trailing: searchButton)
+        }
+    }
+
+    var searchButton: some View {
+        NavigationLink(destination: LazyView(AppBuilder.makeHeroSearchView(container: self.viewModel.container))) {
+            Image(systemName: "magnifyingglass")
+                .imageScale(.large)
         }
     }
 }

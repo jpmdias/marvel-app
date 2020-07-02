@@ -26,8 +26,8 @@ final class ServiceAPI {
             let baseURL = data["BASE_URL"],
             let publicKey = data["PUBLIC_KEY"],
             let privateKey = data["PRIVATE_KEY"]
-        else {
-            fatalError("Missing configuration file APIConfiguration.plist or content mismatch.")
+            else {
+                fatalError("Missing configuration file APIConfiguration.plist or content mismatch.")
         }
         self.session = session
         self.baseURL = baseURL
@@ -52,8 +52,8 @@ final class ServiceAPI {
             guard
                 let httpResponse = response as? HTTPURLResponse,
                 200...300 ~= httpResponse.statusCode
-            else {
-                return self.executeInMainThread(completion, with: .failure(APIError.badResponse))
+                else {
+                    return self.executeInMainThread(completion, with: .failure(APIError.badResponse))
             }
 
             guard let data = data else {

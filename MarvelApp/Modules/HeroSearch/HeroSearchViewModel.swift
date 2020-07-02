@@ -17,8 +17,8 @@ final class HeroSearchViewModel: ObservableObject {
 
     @Published var state: ContentState
     @Published var query: String
-    @Published var error: Error?
-    @Published var results: [Hero]?
+    var error: Error?
+    var results: [Hero]?
 
     let container: DIContainer
 
@@ -26,31 +26,35 @@ final class HeroSearchViewModel: ObservableObject {
 
     init(container: DIContainer) {
         self.container = container
-        self.state = .empty
         self.query = ""
         self.results = nil
+        self.state = .empty
     }
 
     func observe() {
         guard cancelBag.isEmpty else { return }
-
+        
         $query
-            .dropFirst(1)
-            .throttle(for: 1, scheduler: DispatchQueue.main, latest: true)
+            .throttle(for: 0.5, scheduler: DispatchQueue.main, latest: true)
             .sink { [weak self] in self?.search(query: $0) }
             .store(in: &cancelBag)
     }
 
     func search(query: String) {
+        guard !query.isEmpty else {
+            results = nil
+            state = .empty
+            return
+        }
         state = .loading
         container.provider.getHeroes(nameStartsWith: query) { [weak self] result in
             switch result {
-            case .success(let response):
-                self?.results = response.results
-                self?.state = .loaded
-            case .failure(let error):
-                self?.error = error
-                self?.state = .failed
+                case .success(let response):
+                    self?.results = response.results
+                    self?.state = .loaded
+                case .failure(let error):
+                    self?.error = error
+                    self?.state = .failed
             }
         }
     }

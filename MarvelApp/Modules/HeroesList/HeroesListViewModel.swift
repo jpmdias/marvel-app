@@ -3,6 +3,11 @@ import Combine
 
 final class HeroesListViewModel: ObservableObject {
 
+    struct Favourites: Identifiable {
+        let name: String
+        let id: Int
+    }
+
     // Ideally this would have associated values
     // Swift UI currently doesn't allow "if let" (soon)
     // conditions on body variable.
@@ -16,9 +21,9 @@ final class HeroesListViewModel: ObservableObject {
     }
 
     @Published var state: ContentState
-    @Published var query: String
-    @Published var heroes: [Hero]
-    @Published var error: Error?
+    @Published var favourites: [Favourites]
+    var heroes: [Hero]
+    var error: Error?
 
     let container: DIContainer
 
@@ -27,18 +32,27 @@ final class HeroesListViewModel: ObservableObject {
     init(container: DIContainer) {
         self.container = container
         self.state = .loading
-        self.query = ""
         self.heroes = []
+        self.favourites = []
+
+        fetchData()
+    }
+
+    func observe() {
+        self.favourites = container.favouritesRepository.favourites.value
+            .map { name, id in Favourites(name: name, id: id) }
+            .sorted(by: \.name)
+
+        guard cancelBag.isEmpty else { return }
 
         container.heroesRepository.heroes
+            .dropFirst()
             .sink { [weak self] heroes in
                 guard let self = self else { return }
                 self.heroes = Array(heroes).sorted(by: \.name)
                 self.state = .loaded
             }
             .store(in: &cancelBag)
-
-        fetchData()
     }
 
     func fetchData() {
@@ -50,8 +64,8 @@ final class HeroesListViewModel: ObservableObject {
         container.heroesRepository.fetch { [weak self] in
             guard let self = self else { return }
             if self.heroes.isEmpty {
-                self.state = .failed
                 self.error = $0
+                self.state = .failed
             }
         }
     }
