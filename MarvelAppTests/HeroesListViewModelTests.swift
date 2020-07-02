@@ -1,33 +1,27 @@
-//
-//  HeroesListViewModelTests.swift
-//  MarvelAppTests
-//
-//  Created by user176343 on 7/2/20.
-//  Copyright © 2020 jpmdias. All rights reserved.
-//
-
 import XCTest
+@testable import MarvelApp
 
-class HeroesListViewModelTests: XCTestCase {
+final class HeroesListViewModelTests: XCTestCase {
 
-    override func setUpWithError() throws {
-        // Put setup code here. This method is called before the invocation of each test method in the class.
+    private var container: DIContainer!
+    private var viewModel: HeroesListViewModel!
+
+    override func setUp() {
+        container = .stub
+        viewModel = HeroesListViewModel(container: container)
     }
 
-    override func tearDownWithError() throws {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
-    }
+    func test_whenDataIsFetched_stateUpdatesToLoaded() {
+        // Given
+        viewModel.state = .loading
+        viewModel.heroes = []
 
-    func testExample() throws {
-        // This is an example of a functional test case.
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
-    }
+        // When
+        viewModel.observe()
+        viewModel.fetchData()
 
-    func testPerformanceExample() throws {
-        // This is an example of a performance test case.
-        self.measure {
-            // Put the code you want to measure the time of here.
-        }
+        // Then
+        XCTAssertEqual(viewModel.state, .loaded)
+        XCTAssertEqual(viewModel.heroes.isEmpty, false)
     }
-
 }

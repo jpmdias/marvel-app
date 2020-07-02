@@ -1,5 +1,14 @@
 # marvel-app
 
+## Architecture
+
+This application is following a MVVM architecture with a mix of Apple's guidelines and approaches.
+Built with Swift UI and a bit of Combine, the project encounter some limitations of Swift UI which lead to workaround in order to solve them and less ideal code in some situations.
+Implements a basic DI concept to avoid chaining the dependencies to child views and tries to achieve a good flow management while still using "Navigation Link".
+Tests cases and stubs were created in order to test the ViewModels of the different views.
+As this was my first project using Swift UI, learned many thing while having fun coding it. :)
+
+
 ## iOS Coding Challenge
 
 This test should result in a project, driven by data from the Marvel API, that meets the acceptance criteria of the following user stories:
