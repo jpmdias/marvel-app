@@ -7,8 +7,8 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
 
-        let repository = HeroesRepositoryImpl(provider: ServiceAPI.shared)
-        let contentView = HeroesListView(viewModel: .init(repository: repository))
+        let env = AppEnvironment.build()
+        let contentView = AppBuilder.makeHeroesListView(container: env.container)
 
         // Use a UIHostingController as window root view controller.
         if let windowScene = scene as? UIWindowScene {

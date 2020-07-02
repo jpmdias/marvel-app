@@ -22,6 +22,14 @@ struct HeroDetailsView: View {
         }
     }
 
+    var favouriteButton: some View {
+        Button(action: {
+            self.viewModel.toggleFavouriteHero()
+        }) {
+            Image(systemName: viewModel.isFavourite ? "star.fill" : "star")
+        }
+    }
+
     var body: some View {
         VStack {
             if viewModel.state == .loading {
@@ -30,32 +38,29 @@ struct HeroDetailsView: View {
                 failedView
             } else if viewModel.heroDetails != nil {
                 List {
-                    Section(header: Text("Comics")) {
-                        ForEach(viewModel.heroDetails!.comics, id: \.self) { comic in
-                            Text(comic)
-                        }
-                    }
-                    Section(header: Text("Events")) {
-                        ForEach(viewModel.heroDetails!.events, id: \.self) { event in
-                            Text(event)
-                        }
-                    }
-                    Section(header: Text("Stories")) {
-                        ForEach(viewModel.heroDetails!.stories, id: \.self) { story in
-                            Text(story)
-                        }
-                    }
-                    Section(header: Text("Series")) {
-                        ForEach(viewModel.heroDetails!.series, id: \.self) { serie in
-                            Text(serie)
-                        }
-                    }
+                    presentSection(viewModel.heroDetails!.comics, title: "Comics")
+                    presentSection(viewModel.heroDetails!.events, title: "Events")
+                    presentSection(viewModel.heroDetails!.stories, title: "Stories")
+                    presentSection(viewModel.heroDetails!.series, title: "Series")
                 }
             }
         }
         .navigationBarTitle(viewModel.heroDetails?.name ?? "")
+        .navigationBarItems(trailing: favouriteButton)
         .onAppear {
             self.viewModel.observe()
+        }
+    }
+
+    func presentSection(_ data: [String], title: String) -> some View {
+        Section(header: Text(title)) {
+            if data.isEmpty {
+                Text("No entries found.")
+            } else {
+                ForEach(data, id: \.self) { serie in
+                    Text(serie)
+                }
+            }
         }
     }
 }
@@ -63,7 +68,7 @@ struct HeroDetailsView: View {
 #if DEBUG
 struct HeroDetailsView_Previews: PreviewProvider {
     static var previews: some View {
-        HeroDetailsView(viewModel: .init(heroID: 0, repository: HeroesRepositoryImpl.init(provider: ServiceAPI.shared)))
+        AppBuilder.makeHeroDetailsView(container: .stub, heroID: 1011334)
     }
 }
 #endif

@@ -14,25 +14,25 @@ enum APIError: Error {
 
 final class ServiceAPI {
 
-    static let shared = ServiceAPI()
-
-    private let jsonDecode = JSONDecoder()
-    private let session = URLSession.shared
+    private let jsonDecoder: JSONDecoder
+    private let session: URLSession
     private let baseURL: String
     private let keys: (public: String, private: String)
 
-    private init() {
+    init(session: URLSession) {
         guard
             let path = Bundle.main.path(forResource: "APIConfiguration", ofType: "plist"),
             let data = NSDictionary(contentsOfFile: path) as? [String : String],
             let baseURL = data["BASE_URL"],
             let publicKey = data["PUBLIC_KEY"],
             let privateKey = data["PRIVATE_KEY"]
-            else {
-                fatalError("Missing configuration file APIConfiguration.plist or content mismatch.")
+        else {
+            fatalError("Missing configuration file APIConfiguration.plist or content mismatch.")
         }
+        self.session = session
         self.baseURL = baseURL
         self.keys = (publicKey, privateKey)
+        self.jsonDecoder = JSONDecoder()
     }
 
     func get<T: Decodable>(path: String, params: Parameters = [:], completion: @escaping (Result<T, Error>) -> Void) {
@@ -61,7 +61,7 @@ final class ServiceAPI {
             }
 
             do {
-                let model = try self.jsonDecode.decode(T.self, from: data)
+                let model = try self.jsonDecoder.decode(T.self, from: data)
                 self.executeInMainThread(completion, with: .success(model))
             } catch let DecodingError.typeMismatch(type, context)  {
                 #if DEBUG

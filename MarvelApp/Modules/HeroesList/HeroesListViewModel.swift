@@ -20,17 +20,17 @@ final class HeroesListViewModel: ObservableObject {
     @Published var heroes: [Hero]
     @Published var error: Error?
 
-    private let repository: HeroesRepository
+    let container: DIContainer
 
     private var cancelBag = Set<AnyCancellable>()
 
-    init(repository: HeroesRepository) {
-        self.repository = repository
+    init(container: DIContainer) {
+        self.container = container
         self.state = .loading
         self.query = ""
         self.heroes = []
 
-        repository.heroes
+        container.heroesRepository.heroes
             .sink { [weak self] heroes in
                 guard let self = self else { return }
                 self.heroes = Array(heroes).sorted(by: \.name)
@@ -47,7 +47,7 @@ final class HeroesListViewModel: ObservableObject {
         } else {
             state = .fetchingMore
         }
-        repository.fetch { [weak self] in
+        container.heroesRepository.fetch { [weak self] in
             guard let self = self else { return }
             if self.heroes.isEmpty {
                 self.state = .failed

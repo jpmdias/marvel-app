@@ -36,7 +36,7 @@ struct HeroSearchView: View {
                             Text("No results found")
                         } else {
                             ForEach(viewModel.results!) { hero in
-                                NavigationLink(destination: HeroDetailsView(viewModel: .init(heroID: hero.id, repository: HeroesRepositoryImpl(provider: ServiceAPI.shared)))) {
+                                NavigationLink(destination: AppBuilder.makeHeroDetailsView(container: self.viewModel.container, heroID: hero.id)) {
                                     Text(hero.name)
                                 }
                             }
@@ -55,7 +55,7 @@ struct HeroSearchView: View {
 #if DEBUG
 struct HeroesSearchView_Previews: PreviewProvider {
     static var previews: some View {
-        HeroSearchView(viewModel: .init(provider: ServiceAPI.shared))
+        AppBuilder.makeHeroSearchView(container: .stub)
     }
 }
 #endif

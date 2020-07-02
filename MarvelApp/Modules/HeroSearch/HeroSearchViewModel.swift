@@ -20,37 +20,30 @@ final class HeroSearchViewModel: ObservableObject {
     @Published var error: Error?
     @Published var results: [Hero]?
 
-    let provider: HeroesInformationProvider
+    let container: DIContainer
 
-    private var subscriptionToken: AnyCancellable?
+    private var cancelBag = Set<AnyCancellable>()
 
-    deinit {
-        subscriptionToken?.cancel()
-        subscriptionToken = nil
-    }
-
-    init(provider: HeroesInformationProvider) {
-        self.provider = provider
+    init(container: DIContainer) {
+        self.container = container
         self.state = .empty
         self.query = ""
         self.results = nil
     }
 
     func observe() {
-        subscriptionToken = $query
+        guard cancelBag.isEmpty else { return }
+
+        $query
+            .dropFirst(1)
             .throttle(for: 1, scheduler: DispatchQueue.main, latest: true)
             .sink { [weak self] in self?.search(query: $0) }
+            .store(in: &cancelBag)
     }
 
     func search(query: String) {
-        guard !query.isEmpty else {
-            state = .empty
-            results = nil
-            return
-        }
-
         state = .loading
-        provider.getHeroes(nameStartsWith: query) { [weak self] result in
+        container.provider.getHeroes(nameStartsWith: query) { [weak self] result in
             switch result {
             case .success(let response):
                 self?.results = response.results

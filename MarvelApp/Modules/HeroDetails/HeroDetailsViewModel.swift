@@ -25,21 +25,30 @@ final class HeroDetailsViewModel: ObservableObject {
     @Published var state: ContentState
     @Published var heroDetails: HeroDetails?
     @Published var error: Error?
+    @Published var isFavourite: Bool
 
-    private let repository: HeroesRepository
+    let container: DIContainer
     private let heroID: Int
 
     private var cancelBag = Set<AnyCancellable>()
 
-    init(heroID: Int, repository: HeroesRepository) {
+    init(container: DIContainer, heroID: Int) {
+        self.container = container
         self.heroID = heroID
-        self.repository = repository
         self.state = .loading
         self.heroDetails = nil
+        self.isFavourite = false
     }
 
     func observe() {
-        repository.heroes
+        guard cancelBag.isEmpty else { return }
+
+        container.favouritesRepository.favourites
+            .map { $0.contains(self.heroID) }
+            .sink { [weak self] value in self?.isFavourite = value }
+            .store(in: &cancelBag)
+
+        container.heroesRepository.heroes
             .sink { [weak self] _ in
                 guard self?.heroDetails == nil && self?.state == .loading else { return }
                 self?.buildHeroDetails()
@@ -47,10 +56,20 @@ final class HeroDetailsViewModel: ObservableObject {
             .store(in: &cancelBag)
     }
 
+    func toggleFavouriteHero() {
+        container.favouritesRepository.set(
+            heroID: heroID,
+            asFavourite: !isFavourite
+        )
+    }
+
     func buildHeroDetails() {
-        guard let hero = repository.heroes.value.first(where: { $0.id == heroID }) else {
+        guard
+            let hero = container.heroesRepository.heroes.value.first(where: { $0.id == heroID })
+        else {
             return fetchDetails()
         }
+        
         heroDetails = HeroDetails(
             name: hero.name,
             comics: hero.comics.map(\.name).suffix(3),
@@ -63,7 +82,7 @@ final class HeroDetailsViewModel: ObservableObject {
 
     private func fetchDetails() {
         state = .loading
-        repository.fetchDetails(forCharacter: heroID) { [weak self] error in
+        container.heroesRepository.fetchDetails(forCharacter: heroID) { [weak self] error in
             self?.error = error
             self?.state = .failed
         }

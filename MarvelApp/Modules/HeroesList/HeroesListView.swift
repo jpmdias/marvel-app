@@ -23,7 +23,7 @@ struct HeroesListView: View {
     }
 
     var searchButton: some View {
-        NavigationLink(destination: HeroSearchView(viewModel: .init(provider: ServiceAPI.shared))) {
+        NavigationLink(destination: AppBuilder.makeHeroSearchView(container: viewModel.container)) {
             Image(systemName: "magnifyingglass")
                 .imageScale(.large)
         }
@@ -48,7 +48,7 @@ struct HeroesListView: View {
                             }
                         ) {
                             ForEach(viewModel.heroes) { hero in
-                                NavigationLink(destination: HeroDetailsView(viewModel: .init(heroID: hero.id, repository: HeroesRepositoryImpl(provider: ServiceAPI.shared)))) {
+                                NavigationLink(destination: AppBuilder.makeHeroDetailsView(container: self.viewModel.container, heroID: hero.id)) {
                                     Text(hero.name)
                                 }
                                 .onAppear {
@@ -71,13 +71,7 @@ struct HeroesListView: View {
 #if DEBUG
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
-        HeroesListView(
-            viewModel: .init(
-                repository: HeroesRepositoryImpl(
-                    provider: ServiceAPI.shared
-                )
-            )
-        )
+        AppBuilder.makeHeroesListView(container: .stub)
     }
 }
 #endif
