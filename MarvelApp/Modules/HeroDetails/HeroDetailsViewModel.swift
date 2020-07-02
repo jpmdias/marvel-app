@@ -44,7 +44,7 @@ final class HeroDetailsViewModel: ObservableObject {
         guard cancelBag.isEmpty else { return }
 
         container.favouritesRepository.favourites
-            .map { $0.contains(self.heroID) }
+            .map { $0.values.contains(self.heroID) }
             .sink { [weak self] value in self?.isFavourite = value }
             .store(in: &cancelBag)
 
@@ -57,8 +57,9 @@ final class HeroDetailsViewModel: ObservableObject {
     }
 
     func toggleFavouriteHero() {
+        guard let name = heroDetails?.name else { return }
         container.favouritesRepository.set(
-            heroID: heroID,
+            hero: (name, heroID),
             asFavourite: !isFavourite
         )
     }

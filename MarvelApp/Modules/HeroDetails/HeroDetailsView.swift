@@ -23,10 +23,16 @@ struct HeroDetailsView: View {
     }
 
     var favouriteButton: some View {
-        Button(action: {
-            self.viewModel.toggleFavouriteHero()
-        }) {
-            Image(systemName: viewModel.isFavourite ? "star.fill" : "star")
+        Group {
+            if viewModel.state == .loaded {
+                Button(action: {
+                    self.viewModel.toggleFavouriteHero()
+                }) {
+                    Image(systemName: viewModel.isFavourite ? "star.fill" : "star")
+                }
+            } else {
+                EmptyView()
+            }
         }
     }
 

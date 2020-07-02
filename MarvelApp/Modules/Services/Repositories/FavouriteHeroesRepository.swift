@@ -2,39 +2,36 @@ import Combine
 import Foundation
 
 protocol FavouriteHeroesRepository {
-    var favourites: CurrentValueSubject<Set<Int>, Never> { get }
+    var favourites: CurrentValueSubject<[String: Int], Never> { get }
 
-    func  set(heroID: Int, asFavourite: Bool)
+    func  set(hero: (name: String, id: Int), asFavourite: Bool)
 }
 
 final class FavouriteHeroesRepositoryImpl: FavouriteHeroesRepository {
 
-    var favourites: CurrentValueSubject<Set<Int>, Never>
+    var favourites: CurrentValueSubject<[String: Int], Never>
 
     private let keyName = "favourite.heroes"
 
     init() {
-        if let favourites = UserDefaults.standard.array(forKey: keyName) as? [Int] {
-            print("Favourites:", favourites)
-            self.favourites = .init(Set(favourites))
+        if let favourites = UserDefaults.standard.dictionary(forKey: keyName) as? [String: Int] {
+            self.favourites = .init(favourites)
         } else {
-            self.favourites = .init([])
+            self.favourites = .init([:])
             update()
         }
     }
 
-    func set(heroID: Int, asFavourite: Bool) {
+    func set(hero: (name: String, id: Int), asFavourite: Bool) {
         if asFavourite {
-            print("Inserted")
-            favourites.value.insert(heroID)
+            favourites.value[hero.name] = hero.id
         } else {
-            print("Removed")
-            favourites.value.remove(heroID)
+            favourites.value[hero.name] = nil
         }
         update()
     }
 
     private func update() {
-        UserDefaults.standard.set(Array(favourites.value), forKey: keyName)
+        UserDefaults.standard.set(favourites.value, forKey: keyName)
     }
 }
